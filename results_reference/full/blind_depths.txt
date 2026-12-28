@@ -1,0 +1,35 @@
+=== blind-depth lemma(ii): one layer, van Genuchten (1985) nitrification example (Cho 1971) ===
+v=1 cm/h, D=0.18 cm2/h, R=(2,1), kappa=(mu1 R1, mu2 R2)=(0.01,0.1) 1/h, y=1, tau=1 h
+ nu=1.00: sign Re dmu at w=1e-6: +1, at w=1e4: -1; zeros w0 = ['0.426927']
+   w0=0.426927 1/h (period 14.717 h): b_n = ['15.3906', '30.7812', '46.1718'] cm; |Gamma2|/|G e^{b mu1}| = ['2.0e-51', '4.0e-51', '1.7e-50'] ; full-symbol |Gamma2(b1)| = 1.31e-53
+ nu=0.90: sign Re dmu at w=1e-6: +1, at w=1e4: -1; zeros w0 = ['0.26375161']
+   w0=0.263752 1/h (period 23.822 h): b_n = ['22.3029', '44.6057', '66.9086'] cm; |Gamma2|/|G e^{b mu1}| = ['1.7e-49', '3.4e-49', '5.1e-49'] ; full-symbol |Gamma2(b1)| = 1.74e-52
+ nu=0.80: sign Re dmu at w=1e-6: +1, at w=1e4: -1; zeros w0 = ['0.15243613']
+   w0=0.152436 1/h (period 41.218 h): b_n = ['31.5774', '63.1548', '94.7321'] cm; |Gamma2|/|G e^{b mu1}| = ['2.0e-51', '4.0e-51', '1.7e-50'] ; full-symbol |Gamma2(b1)| = 2.56e-55
+ nu=0.60: sign Re dmu at w=1e-6: +1, at w=1e4: -1; zeros w0 = ['0.038816712']
+   w0=0.0388167 1/h (period 161.87 h): b_n = ['58.0862', '116.172', '174.259'] cm; |Gamma2|/|G e^{b mu1}| = ['2.0e-51', '4.0e-51', '1.7e-50'] ; full-symbol |Gamma2(b1)| = 1.28e-56
+Diffusive test set (D=v=5, R=(2,1), k=(0.05,0.5) -> kappa=(0.1,0.5)):
+   nu=1.0: w0=1.00222 b1=38.4765
+   nu=0.8: w0=0.669802 b1=58.0474
+=== necessity of the sign condition (one layer): random scan for zeros of Re dmu when (R1-R2)(k2-k1)<=0 ===
+  tested 400 parameter sets violating the sign condition: zeros of Re dmu found = 0
+  sign condition satisfied (200 random sets): histogram {#zeros of Re dmu on (1e-7,1e7): count} = {1: 200}
+=== blind-depth lemma(iii): two layers. Layer 2 = nitrification set; layer 1 = synthetic topsoil ===
+ nu=1.0 (two layers, a=20 cm):
+   n=-1  w=0.3569287 1/h  b=35.16848 cm   |Gamma2(b)|/|Gamma2(b-0.5)| = 3.9e-37 (closed), 2.5e-18 (brute)
+   n=-2  w=0.3639068 1/h  b=52.38042 cm   |Gamma2(b)|/|Gamma2(b-0.5)| = 3.0e-37 (closed), 4.7e-18 (brute)
+   n=-3  w=0.3703342 1/h  b=69.0876 cm   |Gamma2(b)|/|Gamma2(b-0.5)| = 1.7e-37 (closed), 1.9e-17 (brute)
+   n=-4  w=0.3759464 1/h  b=85.43722 cm   |Gamma2(b)|/|Gamma2(b-0.5)| = 5.0e-37 (closed), 2.0e-17 (brute)
+   n=-5  w=0.3807429 1/h  b=101.5421 cm   |Gamma2(b)|/|Gamma2(b-0.5)| = 5.8e-37 (closed), 6.0e-17 (brute)
+   n=-6  w=0.3848219 1/h  b=117.4785 cm   |Gamma2(b)|/|Gamma2(b-0.5)| = 4.7e-37 (closed), 1.5e-17 (brute)
+   layer-2 w0 = 0.426927, spacing 2pi/|Im dmu2(w0)| = 15.3906 cm (asymptotic spacing of b_n)
+ nu=0.8 (two layers, a=20 cm):
+   n=-1  w=0.1282571 1/h  b=41.96222 cm   |Gamma2(b)|/|Gamma2(b-0.5)| = 2.6e-37 (closed), 1.2e-17 (brute)
+   n=-2  w=0.1379763 1/h  b=75.46597 cm   |Gamma2(b)|/|Gamma2(b-0.5)| = 4.9e-37 (closed), 8.1e-17 (brute)
+   n=-3  w=0.1417319 1/h  b=107.8763 cm   |Gamma2(b)|/|Gamma2(b-0.5)| = 6.9e-37 (closed), 6.3e-17 (brute)
+   n=-4  w=0.1438811 1/h  b=139.9354 cm   |Gamma2(b)|/|Gamma2(b-0.5)| = 5.5e-37 (closed), 3.7e-17 (brute)
+   n=-5  w=0.1452954 1/h  b=171.829 cm   |Gamma2(b)|/|Gamma2(b-0.5)| = 5.0e-37 (closed), 5.7e-17 (brute)
+   n=-6  w=0.1463023 1/h  b=203.6304 cm   |Gamma2(b)|/|Gamma2(b-0.5)| = 5.9e-37 (closed), 5.1e-17 (brute)
+   layer-2 w0 = 0.1524361, spacing 2pi/|Im dmu2(w0)| = 31.57738 cm (asymptotic spacing of b_n)
+=== two layers, layer 2 VIOLATES the sign condition (swap kappa), layer 1 satisfies it ===
+  blind depths found (|n|<=6, w in [1e-4,1e2]): []

@@ -1,0 +1,2 @@
+kap+30% B_inf = 0.0616 ; bound E(e^{Da|eps|}-1) = 0.0618
+kap-30% B_inf = 0.0581 ; bound E(e^{Da|eps|}-1) = 0.0618

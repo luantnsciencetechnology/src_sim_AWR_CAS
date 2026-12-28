@@ -1,0 +1,125 @@
+[
+ {
+  "d": 0.001,
+  "certified": [
+   0.7377897645479384,
+   0.7377897645479384
+  ],
+  "U": {
+   "value": 0.7377897645479384,
+   "status": 0,
+   "max_violation": 0.0,
+   "msg": "Optimization terminated successfully. (HiGHS Status 7: Optim"
+  },
+  "C": {
+   "value": 0.7377897645479385,
+   "status": 0,
+   "max_violation": 2.220446049250313e-16,
+   "msg": "Optimization terminated successfully. (HiGHS Status 7: Optim"
+  },
+  "R": {
+   "value": 0.7377897645479385,
+   "status": 0,
+   "max_violation": 2.220446049250313e-16,
+   "msg": "Optimization terminated successfully. (HiGHS Status 7: Optim"
+  }
+ },
+ {
+  "d": 1e-05,
+  "certified": [
+   0.5556323102069577,
+   0.5556323102069579
+  ],
+  "U": {
+   "value": 0.5848367937767751,
+   "status": 0,
+   "max_violation": 2.873068038578621e-10,
+   "msg": "Optimization terminated successfully. (HiGHS Status 7: Optim"
+  },
+  "C": {
+   "value": 0.60958281868008,
+   "status": 0,
+   "max_violation": 9.148252352609802e-10,
+   "msg": "Optimization terminated successfully. (HiGHS Status 7: Optim"
+  },
+  "R": {
+   "value": 0.5556323102069578,
+   "status": 0,
+   "max_violation": 0.0,
+   "msg": "Optimization terminated successfully. (HiGHS Status 7: Optim"
+  }
+ },
+ {
+  "d": 1e-07,
+  "certified": [
+   0.404502815343283,
+   0.4045028153432831
+  ],
+  "U": {
+   "value": 0.5819844005286372,
+   "status": 0,
+   "max_violation": 3.2112198123108893e-10,
+   "msg": "Optimization terminated successfully. (HiGHS Status 7: Optim"
+  },
+  "C": {
+   "value": 0.608532762967433,
+   "status": 0,
+   "max_violation": 9.495500941878151e-10,
+   "msg": "Optimization terminated successfully. (HiGHS Status 7: Optim"
+  },
+  "R": {
+   "value": 0.404502815343283,
+   "status": 0,
+   "max_violation": 1.5777218104420236e-30,
+   "msg": "Optimization terminated successfully. (HiGHS Status 7: Optim"
+  }
+ },
+ {
+  "d": 1e-08,
+  "certified": [
+   0.3537224920891212,
+   0.3537224920891214
+  ],
+  "U": {
+   "value": 0.5819841174213137,
+   "status": 0,
+   "max_violation": 3.2112532926845267e-10,
+   "msg": "Optimization terminated successfully. (HiGHS Status 7: Optim"
+  },
+  "C": {
+   "value": 0.6085326589225515,
+   "status": 0,
+   "max_violation": 9.495535377964264e-10,
+   "msg": "Optimization terminated successfully. (HiGHS Status 7: Optim"
+  },
+  "R": {
+   "value": null,
+   "status": 2,
+   "msg": "(HiGHS Status 2: Model error)"
+  }
+ },
+ {
+  "d": 1e-09,
+  "certified": [
+   0.3130154600281912,
+   0.31301546002819136
+  ],
+  "U": {
+   "value": 0.5819841145616457,
+   "status": 0,
+   "max_violation": 3.211253620870148e-10,
+   "msg": "Optimization terminated successfully. (HiGHS Status 7: Optim"
+  },
+  "C": {
+   "value": 0.6085326578711645,
+   "status": 0,
+   "max_violation": 9.495535666267687e-10,
+   "msg": "Optimization terminated successfully. (HiGHS Status 7: Optim"
+  },
+  "R": {
+   "value": null,
+   "status": 2,
+   "msg": "(HiGHS Status 2: Model error)"
+  }
+ }
+]

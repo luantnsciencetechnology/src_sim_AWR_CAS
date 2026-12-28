@@ -1,0 +1,38 @@
+x0=25 d=1e-02  par [0.0966863, 0.0966881]  dau [0.193478, 0.19348]
+x0=25 d=1e-04  par [0.00853061, 0.00853133]  dau [0.0265159, 0.0265185]  exponents par [0.527, 0.527] dau [0.432, 0.432]  dau/d=265.19
+x0=25 d=1e-06  par [0.000726921, 0.000727048]  dau [0.000455381, 0.000455403]  exponents par [0.535, 0.535] dau [0.883, 0.883]  dau/d=455.4
+x0=25 d=1e-08  par [6.20671e-05, 6.20842e-05]  dau [6.23047e-06, 6.23098e-06]  exponents par [0.534, 0.534] dau [0.932, 0.932]  dau/d=623.1
+x0=25 d=1e-10  par [5.36729e-06, 5.36931e-06]  dau [1.45785e-07, 1.45807e-07]  exponents par [0.531, 0.532] dau [0.815, 0.815]  dau/d=1458.1
+x0=25 d=1e-12  par [4.70386e-07, 4.70624e-07]  dau [3.91136e-09, 3.91233e-09]  exponents par [0.529, 0.529] dau [0.786, 0.786]  dau/d=3912.3
+x0=25 d=1e-14  par [4.17505e-08, 4.17768e-08]  dau [1.14945e-10, 1.14985e-10]  exponents par [0.526, 0.526] dau [0.766, 0.766]  dau/d=11499
+x0=25 d=1e-16  par [3.74463e-09, 3.74751e-09]  dau [3.59207e-12, 3.5937e-12]  exponents par [0.523, 0.524] dau [0.752, 0.753]  dau/d=35937
+x0=25 d=1e-20  par [3.08977e-11, 3.09312e-11]  dau [3.96066e-15, 3.96345e-15]  exponents par [0.521, 0.521] dau [0.739, 0.739]  dau/d=3.9634e+05
+x0=25 d=1e-24  par [2.6176e-13, 2.62145e-13]  dau [4.82447e-18, 4.82915e-18]  exponents par [0.518, 0.518] dau [0.728, 0.729]  dau/d=4.8291e+06
+x0=40 d=1e-02  par [0.0247824, 0.0247827]  dau [0.0733342, 0.0733345]
+x0=40 d=1e-04  par [0.000592091, 0.000592122]  dau [0.00335758, 0.00335794]  exponents par [0.811, 0.811] dau [0.670, 0.670]  dau/d=33.579
+x0=40 d=1e-06  par [1.39503e-05, 1.39518e-05]  dau [4.52575e-05, 4.52625e-05]  exponents par [0.814, 0.814] dau [0.935, 0.935]  dau/d=45.262
+x0=40 d=1e-08  par [3.28951e-07, 3.29006e-07]  dau [4.52575e-07, 4.52625e-07]  exponents par [0.814, 0.814] dau [1.000, 1.000]  dau/d=45.262
+x0=40 d=1e-10  par [7.79635e-09, 7.79812e-09]  dau [4.52575e-09, 4.52625e-09]  exponents par [0.813, 0.813] dau [1.000, 1.000]  dau/d=45.262
+x0=40 d=1e-12  par [1.85754e-10, 1.85811e-10]  dau [4.52575e-11, 4.52625e-11]  exponents par [0.811, 0.812] dau [1.000, 1.000]  dau/d=45.262
+x0=40 d=1e-14  par [4.44855e-12, 4.45026e-12]  dau [4.52575e-13, 4.52625e-13]  exponents par [0.810, 0.810] dau [1.000, 1.000]  dau/d=45.262
+x0=40 d=1e-16  par [1.06981e-13, 1.07031e-13]  dau [4.52575e-15, 4.52625e-15]  exponents par [0.809, 0.810] dau [1.000, 1.000]  dau/d=45.262
+x0=40 d=1e-20  par [6.24994e-17, 6.25411e-17]  dau [4.52575e-19, 4.52625e-19]  exponents par [0.808, 0.808] dau [1.000, 1.000]  dau/d=45.262
+x0=40 d=1e-24  par [3.69001e-20, 3.6934e-20]  dau [4.52575e-23, 4.52625e-23]  exponents par [0.807, 0.807] dau [1.000, 1.000]  dau/d=45.262
+Robin zero: b1 = 15.259146 cm, w = 0.425582, c = 0.00053206 cm^-1, floor F = 0.92014
+Robin, typical sin^2 24 h input at b1: r_par = 0.7108, r_dau = 0.0546
+MR Robin eta=5e-02 (delta_dau/E=2.73e-03): e_dau(b1)=0.9350 e_ref=0.9318 excess=0.3%  width(half-level)=nan cm (pred 11.09)  width(e >= 1.05 e_far, scan +-6 cm)=2.2 cm (e_far=0.9029)
+MR Robin eta=2e-02 (delta_dau/E=1.09e-03): e_dau(b1)=0.9273 e_ref=0.8944 excess=3.7%  width(half-level)=4.167 cm (pred 4.527)  width(e >= 1.05 e_far, scan +-6 cm)=8.85 cm (e_far=0.8298)
+MR Robin eta=1e-02 (delta_dau/E=5.46e-04): e_dau(b1)=0.9241 e_ref=0.7978 excess=15.8%  width(half-level)=2.715 cm (pred 2.391)  width(e >= 1.05 e_far, scan +-6 cm)=7.6 cm (e_far=0.7780)
+MR Robin eta=5e-03 (delta_dau/E=2.73e-04): e_dau(b1)=0.9222 e_ref=0.7391 excess=24.8%  width(half-level)=1.414 cm (pred 1.238)  width(e >= 1.05 e_far, scan +-6 cm)=6.9 cm (e_far=0.7295)
+MR Robin eta=1e-03 (delta_dau/E=5.46e-05): e_dau(b1)=0.9206 e_ref=0.6388 excess=44.1%  width(half-level)=0.2995 cm (pred 0.2634)  width(e >= 1.05 e_far, scan +-6 cm)=6.25 cm (e_far=0.6283)
+A: Dirichlet b=35.1685 (w=0.35693) -> Robin b=34.8687 (w=0.35265), shift -0.2998 cm; brute |G2^R(b)|/|G2^R(0.97b)| = 1.0e-22
+A: Dirichlet b=52.3804 (w=0.36391) -> Robin b=52.2683 (w=0.36033), shift -0.1121 cm; brute |G2^R(b)|/|G2^R(0.97b)| = 1.3e-14
+A: Dirichlet b=69.0876 (w=0.37033) -> Robin b=69.0701 (w=0.36735), shift -0.0175 cm; brute |G2^R(b)|/|G2^R(0.97b)| = 1.9e-16
+A: Dirichlet b=85.4372 (w=0.37595) -> Robin b=85.4678 (w=0.37342), shift 0.0306 cm; brute |G2^R(b)|/|G2^R(0.97b)| = 1.1e-17
+A: Dirichlet b=101.5421 (w=0.38074) -> Robin b=101.5976 (w=0.37857), shift 0.0555 cm; brute |G2^R(b)|/|G2^R(0.97b)| = 1.7e-18
+A: Dirichlet b=117.4785 (w=0.38482) -> Robin b=117.5471 (w=0.38292), shift 0.0686 cm; brute |G2^R(b)|/|G2^R(0.97b)| = 6.5e-10
+B: Dirichlet b=24.2838 (w=0.38229) -> Robin b=24.1458 (w=0.37913), shift -0.1380 cm; brute |G2^R(b)|/|G2^R(0.97b)| = 1.7e-24
+B: Dirichlet b=40.0800 (w=0.39258) -> Robin b=39.9930 (w=0.39009), shift -0.0870 cm; brute |G2^R(b)|/|G2^R(0.97b)| = 8.2e-25
+B: Dirichlet b=55.7130 (w=0.39912) -> Robin b=55.6523 (w=0.39711), shift -0.0607 cm; brute |G2^R(b)|/|G2^R(0.97b)| = 4.1e-25
+B: Dirichlet b=71.2619 (w=0.40362) -> Robin b=71.2164 (w=0.40193), shift -0.0455 cm; brute |G2^R(b)|/|G2^R(0.97b)| = 2.4e-25
+B: Dirichlet b=86.7630 (w=0.40688) -> Robin b=86.7271 (w=0.40543), shift -0.0359 cm; brute |G2^R(b)|/|G2^R(0.97b)| = 4.5e-13

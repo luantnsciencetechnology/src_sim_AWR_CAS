@@ -1,0 +1,7 @@
+transfer-symbol lemma: max rel. diff closed formula vs brute force (m=3, two layers, nu in {1,0.7}, 5 freqs, 4 depths): 7.01e-35
+one-layer Bateman form Gamma2 = G(e^{b mu1}-e^{b mu2}): rel diff 9.34e-61
+transfer-symbol lemma: eps=0.0001  |Gamma2(eps)-confluent|/|confluent| = 0.000161
+transfer-symbol lemma: eps=1e-08  |Gamma2(eps)-confluent|/|confluent| = 1.61e-8
+transfer-symbol lemma: eps=1e-12  |Gamma2(eps)-confluent|/|confluent| = 1.61e-12
+transfer-symbol lemma: brute force (Jordan block) vs confluent formula rel diff: 9.67e-32
+blind-depth lemma(i): |w_1 e^{a mu1^-(p11)}| over w in [1e-4,1e4]: min 0.95928, max 0.98448 (A_11 -> (1+eta sqrt(D1 R12/(D2 R11)))/2 = 0.959279)

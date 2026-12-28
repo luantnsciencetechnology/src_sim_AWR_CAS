@@ -1,0 +1,5 @@
+(i) sup_w |Gamma1(kappa)/Gamma1(kappa')| on [1e-6,1e6] = 1.50049 ; value at w=1e6: (1.00031 - 0.000224142j) (-> 1)
+(i') Gamma2(y=0.7)/Gamma2(y=0.35) = (2.0 + 0.0j) (expected 2)
+(ii) rho(0) closed = (0.0676653838469996 + 0.0j), brute steady state = (0.0676653838469996 + 0.0j)
+(v) max rel diff of symbol under (R,tau)->(R c^(1-nu), c tau), kappa fixed: 5.29e-41
+(vi) layer-2 law: |lhs-rhs|/|lhs| = 3.69e-41

@@ -1,0 +1,11 @@
+=== (1) R1 = R2 flip-flop: theta=(k1,k2,y) vs theta'=(k2,k1,y k1/k2); one layer D=v=5, R=(2,2), nu=0.8, b=50 ===
+  w=  1e+01: (rho'-rho)*sigma'^2/(q b^2 dk) = (0.96250152 + 0.087535927j) ; rho*sigma'/(q b) = (0.88087095 + 0.1001167j)
+  w=  1e+02: (rho'-rho)*sigma'^2/(q b^2 dk) = (0.99498062 + 0.01470599j) ; rho*sigma'/(q b) = (0.95714984 + 0.034909843j)
+  w=  1e+03: (rho'-rho)*sigma'^2/(q b^2 dk) = (0.99923028 + 0.0023501656j) ; rho*sigma'/(q b) = (0.98352073 + 0.012667565j)
+  w=  1e+04: (rho'-rho)*sigma'^2/(q b^2 dk) = (0.99987867 + 0.00037295697j) ; rho*sigma'/(q b) = (0.9935219 + 0.0048224782j)
+  w=  1e+05: (rho'-rho)*sigma'^2/(q b^2 dk) = (0.99998079 + 5.9121745e-5j) ; rho*sigma'/(q b) = (0.99743354 + 0.0018833594j)
+=== (2) PPDB sensitivity, atrazine->DEA (soil assumed: rho_b=1.5, theta=0.3, foc=0.01, v=2 cm/d, alphaL=5 cm), nu=0.9, beta=1, prior t_c=10 d, T=1 ===
+  Koc (atr,DEA)=(100,110): R=(6.00,6.50) sign-cond holds | b=20:M/M b=50:M/M b=100:M/M   (M = parent better, C = daughter better; d=1e-4/1e-6)
+  Koc (atr,DEA)=(100,79): R=(6.00,4.95) sign-cond fails | b=20:M/M b=50:M/M b=100:M/M   (M = parent better, C = daughter better; d=1e-4/1e-6)
+  Koc (atr,DEA)=(174,110): R=(9.70,6.50) sign-cond fails | b=20:M/M b=50:M/M b=100:C/C   (M = parent better, C = daughter better; d=1e-4/1e-6)
+  Koc (atr,DEA)=(174,79): R=(9.70,4.95) sign-cond fails | b=20:M/M b=50:C/C b=100:C/C   (M = parent better, C = daughter better; d=1e-4/1e-6)

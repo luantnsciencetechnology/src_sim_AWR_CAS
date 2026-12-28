@@ -1,0 +1,13 @@
+Huang homogeneous column fit (12 depths, n=398 points):
+   ADE nu=1       v=0.5759 cm/min D=1.2327 cm2/min nu=1.0000 RMSE=0.1162 AIC=-1709.5
+   fractional nu  v=0.6550 cm/min D=0.0737 cm2/min nu=0.9761 RMSE=0.0864 AIC=-1943.4
+   per-depth ADE alpha_L = D/v (cm): [0.09, 0.22, 0.51, 0.76, 1.11, 1.13, 2.26, 3.6, 3.16, 4.15, 3.62, 4.89]
+   inversion vs closed form (ADE) max abs err: 1.8e-08
+b=400 cm: Da1=0.102, N=1381, T=6909 min, tail=7.0e-04, noise sd=2.44e-03 (eta=1%), peak daughter/parent=0.025
+   parent   worst-case L2 bound (rel)=0.761  realised rel.L2 err (median)=0.399 | det. point half-width=1.073 (coverage 1.000) | GP: sd=0.057, pointwise cov=0.981, simultaneous cov=0.000, rel.L2=0.262
+   daughter worst-case L2 bound (rel)=2.080  realised rel.L2 err (median)=0.939 | det. point half-width=1.890 (coverage 1.000) | GP: sd=0.081, pointwise cov=0.951, simultaneous cov=0.000, rel.L2=0.825
+   both     worst-case L2 bound (rel)=0.761  realised rel.L2 err (median)=0.399 | det. point half-width=1.073 (coverage 1.000) | GP: sd=0.057, pointwise cov=0.981, simultaneous cov=0.000, rel.L2=0.262
+b=1000 cm: Da1=0.254, N=2554, T=12772 min, tail=1.2e-03, noise sd=9.86e-04 (eta=1%), peak daughter/parent=0.054
+   parent   worst-case L2 bound (rel)=1.196  realised rel.L2 err (median)=0.659 | det. point half-width=1.330 (coverage 1.000) | GP: sd=0.049, pointwise cov=0.974, simultaneous cov=0.000, rel.L2=0.551
+   daughter worst-case L2 bound (rel)=2.111  realised rel.L2 err (median)=0.951 | det. point half-width=1.886 (coverage 1.000) | GP: sd=0.058, pointwise cov=0.958, simultaneous cov=0.000, rel.L2=0.868
+   both     worst-case L2 bound (rel)=1.196  realised rel.L2 err (median)=0.659 | det. point half-width=1.330 (coverage 1.000) | GP: sd=0.049, pointwise cov=0.974, simultaneous cov=0.000, rel.L2=0.551

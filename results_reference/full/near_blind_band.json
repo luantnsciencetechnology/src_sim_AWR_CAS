@@ -1,0 +1,198 @@
+{
+ "1.0": {
+  "b1": 15.390597961942374,
+  "w0": 0.4269270039089428,
+  "floor": 0.9196917219515393,
+  "c": 0.0005318574356538269,
+  "slope_loglog": 0.9832775919547205,
+  "min_abs_G2_over_c_db_median": 1.0000012572845156,
+  "rows": [
+   {
+    "delta": 0.001,
+    "e_ref": 0.8768252520141062,
+    "level": 0.8982584869828227,
+    "width_half_floor": 4.34193205372179,
+    "predicted_lower": 4.186329722705477,
+    "ratio": 1.0371691532495324,
+    "e_dau_at_b1": 0.9264056974875857,
+    "width_dau_worse_than_par": 6.000000000000002,
+    "touches_grid_edge": false
+   },
+   {
+    "delta": 0.0001,
+    "e_ref": 0.6718448561413305,
+    "level": 0.7957682890464348,
+    "width_half_floor": 0.5026065840409721,
+    "predicted_lower": 0.472550396200723,
+    "ratio": 1.0636041956199787,
+    "e_dau_at_b1": 0.9204704476348489,
+    "width_dau_worse_than_par": 6.000000000000002,
+    "touches_grid_edge": false
+   },
+   {
+    "delta": 1e-05,
+    "e_ref": 0.5535950638126765,
+    "level": 0.7366433928821079,
+    "width_half_floor": 0.052233674874599956,
+    "predicted_lower": 0.05104785081986687,
+    "ratio": 1.0232296567962778,
+    "e_dau_at_b1": 0.9197709256593187,
+    "width_dau_worse_than_par": 0.08954973270310873,
+    "touches_grid_edge": false
+   },
+   {
+    "delta": 1e-06,
+    "e_ref": 0.4676968791298486,
+    "level": 0.6936943005406939,
+    "width_half_floor": 0.005428414345409749,
+    "predicted_lower": 0.005420840563051514,
+    "ratio": 1.001397160139676,
+    "e_dau_at_b1": 0.9196994115924642,
+    "width_dau_worse_than_par": 0.009306506861715746,
+    "touches_grid_edge": false
+   },
+   {
+    "delta": 1e-07,
+    "e_ref": 0.4028600305246684,
+    "level": 0.6612758762381039,
+    "width_half_floor": 0.0005641510457792265,
+    "predicted_lower": 0.0005686592143843218,
+    "ratio": 0.9920722842590772,
+    "e_dau_at_b1": 0.9196918111930116,
+    "width_dau_worse_than_par": 0.0009671840144314103,
+    "touches_grid_edge": false
+   },
+   {
+    "delta": 1e-08,
+    "e_ref": 0.35226293552659305,
+    "level": 0.6359773287390662,
+    "width_half_floor": 5.862971803693995e-05,
+    "predicted_lower": 5.912799140472963e-05,
+    "ratio": 0.99157296982441,
+    "e_dau_at_b1": 0.9196917231727262,
+    "width_dau_worse_than_par": 0.00010051514834330533,
+    "touches_grid_edge": false
+   },
+   {
+    "delta": 1e-09,
+    "e_ref": 0.3117236975315035,
+    "level": 0.6157077097415213,
+    "width_half_floor": 6.093126767581225e-06,
+    "predicted_lower": 6.107453493326059e-06,
+    "ratio": 0.9976542227033756,
+    "e_dau_at_b1": 0.9196917222925234,
+    "width_dau_worse_than_par": 1.0446093913429877e-05,
+    "touches_grid_edge": false
+   },
+   {
+    "delta": 1e-10,
+    "e_ref": 0.27853694759526915,
+    "level": 0.5991143347734043,
+    "width_half_floor": 6.332316608848032e-07,
+    "predicted_lower": 6.276608627885518e-07,
+    "ratio": 1.0088754906136757,
+    "e_dau_at_b1": 0.9196917222837213,
+    "width_dau_worse_than_par": 1.2092026118182275e-06,
+    "touches_grid_edge": false
+   }
+  ]
+ },
+ "0.8": {
+  "b1": 31.57737925148191,
+  "w0": 0.15243613126883312,
+  "floor": 0.9885802505795099,
+  "c": 2.1207852726108368e-05,
+  "slope_loglog": 0.9288252696359541,
+  "min_abs_G2_over_c_db_median": 0.9999991988015211,
+  "rows": [
+   {
+    "delta": 0.001,
+    "e_ref": 0.9939100159227175,
+    "level": 0.9912451332511137,
+    "width_half_floor": 6.0000000000000036,
+    "predicted_lower": 95.13760817150697,
+    "ratio": 0.06306654240438389,
+    "e_dau_at_b1": 0.9940337395469365,
+    "width_dau_worse_than_par": 6.0000000000000036,
+    "touches_grid_edge": true
+   },
+   {
+    "delta": 0.0001,
+    "e_ref": 0.9896724267423649,
+    "level": 0.9891263386609375,
+    "width_half_floor": 4.136885094193417,
+    "predicted_lower": 9.534140119736955,
+    "ratio": 0.43390227563674116,
+    "e_dau_at_b1": 0.9900478802073376,
+    "width_dau_worse_than_par": 6.0000000000000036,
+    "touches_grid_edge": true
+   },
+   {
+    "delta": 1e-05,
+    "e_ref": 0.9446200269448661,
+    "level": 0.9666001387621881,
+    "width_half_floor": 1.1298725332054573,
+    "predicted_lower": 0.9756329148671826,
+    "ratio": 1.1580918560535363,
+    "e_dau_at_b1": 0.9887733930980253,
+    "width_dau_worse_than_par": 6.0000000000000036,
+    "touches_grid_edge": false
+   },
+   {
+    "delta": 1e-06,
+    "e_ref": 0.890934109649963,
+    "level": 0.9397571801147364,
+    "width_half_floor": 0.11109890507472642,
+    "predicted_lower": 0.10035006178685844,
+    "ratio": 1.1071134695531957,
+    "e_dau_at_b1": 0.9886002694753553,
+    "width_dau_worse_than_par": 0.13783365216426802,
+    "touches_grid_edge": false
+   },
+   {
+    "delta": 1e-07,
+    "e_ref": 0.8264736704722915,
+    "level": 0.9075269605259007,
+    "width_half_floor": 0.011546016846693874,
+    "predicted_lower": 0.010391392784023658,
+    "ratio": 1.111113503903481,
+    "e_dau_at_b1": 0.9885822148639625,
+    "width_dau_worse_than_par": 0.01286041340108568,
+    "touches_grid_edge": false
+   },
+   {
+    "delta": 1e-08,
+    "e_ref": 0.758426935621999,
+    "level": 0.8735035931007544,
+    "width_half_floor": 0.0011999263623181378,
+    "predicted_lower": 0.0010796142320879966,
+    "ratio": 1.1114399260905026,
+    "e_dau_at_b1": 0.9885802867215544,
+    "width_dau_worse_than_par": 0.0013365257712010248,
+    "touches_grid_edge": false
+   },
+   {
+    "delta": 1e-09,
+    "e_ref": 0.6918140109919375,
+    "level": 0.8401971307857237,
+    "width_half_floor": 0.00012470302911538056,
+    "predicted_lower": 0.00011224114869443453,
+    "ratio": 1.1110277341768149,
+    "e_dau_at_b1": 0.9885802510867118,
+    "width_dau_worse_than_par": 0.00013889920030862868,
+    "touches_grid_edge": false
+   },
+   {
+    "delta": 1e-10,
+    "e_ref": 0.629548145663388,
+    "level": 0.809064198121449,
+    "width_half_floor": 1.2959833171066748e-05,
+    "predicted_lower": 1.1656020784027024e-05,
+    "ratio": 1.1118574178270528,
+    "e_dau_at_b1": 0.9885802507303633,
+    "width_dau_worse_than_par": 1.4435178329108567e-05,
+    "touches_grid_edge": false
+   }
+  ]
+ }
+}

@@ -1,0 +1,5 @@
+d=1e-03 certified [0.737790, 0.737790] | U: 0.737790 (viol 0.0e+00) | C: 0.737790 (viol 2.2e-16) | R: 0.737790 (viol 2.2e-16)
+d=1e-05 certified [0.555632, 0.555632] | U: 0.584837 (viol 2.9e-10) | C: 0.609583 (viol 9.1e-10) | R: 0.555632 (viol 0.0e+00)
+d=1e-07 certified [0.404503, 0.404503] | U: 0.581984 (viol 3.2e-10) | C: 0.608533 (viol 9.5e-10) | R: 0.404503 (viol 1.6e-30)
+d=1e-08 certified [0.353722, 0.353722] | U: 0.581984 (viol 3.2e-10) | C: 0.608533 (viol 9.5e-10) | R: FAIL status 2 (HiGHS Status 2: Model error)
+d=1e-09 certified [0.313015, 0.313015] | U: 0.581984 (viol 3.2e-10) | C: 0.608533 (viol 9.5e-10) | R: FAIL status 2 (HiGHS Status 2: Model error)

@@ -1,0 +1,61 @@
+--- case A (switch at a) (nu=1.0, a=2.0, b=5.0) ---
+  i=1: theta*=5.6742346, optimal path (s1,s2)=(1, 1), ties=[], L_i=0.70494089
+     w=   1e+02: -ln|G|/kappa = 5.5858393  (theta*=5.6742346); |G/pred - 1| = 0.0349 ; |G/pred-1|*|sigma| = 0.349
+     w=   1e+03: -ln|G|/kappa = 5.6455075  (theta*=5.6742346); |G/pred - 1| = 0.0112 ; |G/pred-1|*|sigma| = 0.355
+     w=   1e+04: -ln|G|/kappa = 5.6650729  (theta*=5.6742346); |G/pred - 1| = 0.00357 ; |G/pred-1|*|sigma| = 0.357
+     w=   1e+05: -ln|G|/kappa = 5.6713297  (theta*=5.6742346); |G/pred - 1| = 0.00113 ; |G/pred-1|*|sigma| = 0.357
+  i=2: theta*=4.1213203, optimal path (s1,s2)=(1, 2), ties=[], L_i=0.10811226
+     w=   1e+02: -ln|G|/kappa = 4.9495162  (theta*=4.1213203); |G/pred - 1| = 0.0363 ; |G/pred-1|*|sigma| = 0.363
+     w=   1e+03: -ln|G|/kappa = 4.4853841  (theta*=4.1213203); |G/pred - 1| = 0.0117 ; |G/pred-1|*|sigma| = 0.371
+     w=   1e+04: -ln|G|/kappa = 4.2689299  (theta*=4.1213203); |G/pred - 1| = 0.00373 ; |G/pred-1|*|sigma| = 0.373
+     w=   1e+05: -ln|G|/kappa = 4.178288  (theta*=4.1213203); |G/pred - 1| = 0.00118 ; |G/pred-1|*|sigma| = 0.374
+--- case A (switch at a) (nu=0.7, a=2.0, b=5.0) ---
+  i=1: theta*=5.6742346, optimal path (s1,s2)=(1, 1), ties=[], L_i=0.70494089
+     w=   1e+02: -ln|G|/kappa = 5.5359984  (theta*=5.6742346); |G/pred - 1| = 0.067 ; |G/pred-1|*|sigma| = 0.336
+     w=   1e+03: -ln|G|/kappa = 5.6090698  (theta*=5.6742346); |G/pred - 1| = 0.031 ; |G/pred-1|*|sigma| = 0.348
+     w=   1e+04: -ln|G|/kappa = 5.6444334  (theta*=5.6742346); |G/pred - 1| = 0.0141 ; |G/pred-1|*|sigma| = 0.353
+     w=   1e+05: -ln|G|/kappa = 5.6607836  (theta*=5.6742346); |G/pred - 1| = 0.00633 ; |G/pred-1|*|sigma| = 0.356
+  i=2: theta*=4.1213203, optimal path (s1,s2)=(1, 2), ties=[], L_i=0.10811226
+     w=   1e+02: -ln|G|/kappa = 5.176432  (theta*=4.1213203); |G/pred - 1| = 0.0677 ; |G/pred-1|*|sigma| = 0.339
+     w=   1e+03: -ln|G|/kappa = 4.757707  (theta*=4.1213203); |G/pred - 1| = 0.0323 ; |G/pred-1|*|sigma| = 0.363
+     w=   1e+04: -ln|G|/kappa = 4.480117  (theta*=4.1213203); |G/pred - 1| = 0.0147 ; |G/pred-1|*|sigma| = 0.369
+     w=   1e+05: -ln|G|/kappa = 4.3150594  (theta*=4.1213203); |G/pred - 1| = 0.00662 ; |G/pred-1|*|sigma| = 0.372
+--- case B (daughter fastest throughout) (nu=0.8, a=2.0, b=5.0) ---
+  i=1: theta*=7.1383362, optimal path (s1,s2)=(1, 1), ties=[], L_i=0.97056275
+     w=   1e+02: -ln|G|/kappa = 6.9544728  (theta*=7.1383362); |G/pred - 1| = 0.0383 ; |G/pred-1|*|sigma| = 0.242
+     w=   1e+03: -ln|G|/kappa = 7.0636576  (theta*=7.1383362); |G/pred - 1| = 0.0154 ; |G/pred-1|*|sigma| = 0.245
+     w=   1e+04: -ln|G|/kappa = 7.108371  (theta*=7.1383362); |G/pred - 1| = 0.00618 ; |G/pred-1|*|sigma| = 0.246
+     w=   1e+05: -ln|G|/kappa = 7.1263696  (theta*=7.1383362); |G/pred - 1| = 0.00246 ; |G/pred-1|*|sigma| = 0.246
+  i=2: theta*=4.5980762, optimal path (s1,s2)=(2, 2), ties=[], L_i=0.069594323
+     w=   1e+02: -ln|G|/kappa = 5.6524547  (theta*=4.5980762); |G/pred - 1| = 0.0401 ; |G/pred-1|*|sigma| = 0.253
+     w=   1e+03: -ln|G|/kappa = 5.1599415  (theta*=4.5980762); |G/pred - 1| = 0.016 ; |G/pred-1|*|sigma| = 0.253
+     w=   1e+04: -ln|G|/kappa = 4.8787095  (theta*=4.5980762); |G/pred - 1| = 0.00637 ; |G/pred-1|*|sigma| = 0.254
+     w=   1e+05: -ln|G|/kappa = 4.7325291  (theta*=4.5980762); |G/pred - 1| = 0.00254 ; |G/pred-1|*|sigma| = 0.254
+--- case C (m=3) (nu=0.9, a=2.0, b=4.0) ---
+  i=1: theta*=5.2659863, optimal path (s1,s2)=(1, 1), ties=[], L_i=0.63627327
+     w=   1e+02: -ln|G|/kappa = 5.2001209  (theta*=5.2659863); |G/pred - 1| = 0.0394 ; |G/pred-1|*|sigma| = 0.313
+     w=   1e+03: -ln|G|/kappa = 5.2414441  (theta*=5.2659863); |G/pred - 1| = 0.0143 ; |G/pred-1|*|sigma| = 0.321
+     w=   1e+04: -ln|G|/kappa = 5.2571301  (theta*=5.2659863); |G/pred - 1| = 0.00513 ; |G/pred-1|*|sigma| = 0.324
+  i=2: theta*=4.5819889, optimal path (s1,s2)=(1, 2), ties=[], L_i=0.15533826
+     w=   1e+02: -ln|G|/kappa = 5.4346062  (theta*=4.5819889); |G/pred - 1| = 0.0289 ; |G/pred-1|*|sigma| = 0.229
+     w=   1e+03: -ln|G|/kappa = 5.0054586  (theta*=4.5819889); |G/pred - 1| = 0.0138 ; |G/pred-1|*|sigma| = 0.31
+     w=   1e+04: -ln|G|/kappa = 4.7752908  (theta*=4.5819889); |G/pred - 1| = 0.00498 ; |G/pred-1|*|sigma| = 0.314
+  i=3: theta*=3.7888544, optimal path (s1,s2)=(1, 3), ties=[], L_i=0.006464405
+     w=   1e+02: -ln|G|/kappa = 5.8539272  (theta*=3.7888544); |G/pred - 1| = 0.0259 ; |G/pred-1|*|sigma| = 0.206
+     w=   1e+03: -ln|G|/kappa = 4.7642908  (theta*=3.7888544); |G/pred - 1| = 0.0139 ; |G/pred-1|*|sigma| = 0.312
+     w=   1e+04: -ln|G|/kappa = 4.2211936  (theta*=3.7888544); |G/pred - 1| = 0.00501 ; |G/pred-1|*|sigma| = 0.316
+random m=3,4 (3000 draws): min over draws of |tau_{s2 s1}| (normalised) for unique switching optima:
+   (m,i,s1,s2)=(3, 2, 1, 2) : 0.0196
+   (m,i,s1,s2)=(3, 3, 1, 2) : 0.0196
+   (m,i,s1,s2)=(3, 3, 1, 3) : 0.00321
+   (m,i,s1,s2)=(3, 3, 2, 3) : 0.00644
+   (m,i,s1,s2)=(4, 2, 1, 2) : 0.0133
+   (m,i,s1,s2)=(4, 3, 1, 2) : 0.0133
+   (m,i,s1,s2)=(4, 3, 1, 3) : 0.000972
+   (m,i,s1,s2)=(4, 3, 2, 3) : 0.00978
+   (m,i,s1,s2)=(4, 4, 1, 2) : 0.0133
+   (m,i,s1,s2)=(4, 4, 1, 3) : 0.000972
+   (m,i,s1,s2)=(4, 4, 1, 4) : 3.36e-5
+   (m,i,s1,s2)=(4, 4, 2, 3) : 0.0351
+   (m,i,s1,s2)=(4, 4, 2, 4) : 0.00439
+   (m,i,s1,s2)=(4, 4, 3, 4) : 0.0316

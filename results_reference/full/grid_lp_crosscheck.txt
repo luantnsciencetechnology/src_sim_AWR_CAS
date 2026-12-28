@@ -1,0 +1,64 @@
+=== (1) one layer, diffusive test set: D=v=5, R=(2,1), kappa=(0.1,0.5), nu=0.8, beta=1, E=1, T=1 (boundary target) ===
+  exact w0 = 0.669802237293621, b1 = 58.0473524898197
+ b=40.000 d=1e-03: e_par=0.7588 e_dau=0.8439 e_both=0.7588 [certified upper 0.7589, gap primal/dual 0.0e+00, #atoms 2]; gain(both vs best single)=0.0%; multipliers(both) l0=0.528 l_par=47.8 l_dau=0
+ b=40.000 d=1e-05: e_par=0.5135 e_dau=0.4945 e_both=0.4945 [certified upper 0.4945, gap primal/dual 5.6e-17, #atoms 2]; gain(both vs best single)=0.0%; multipliers(both) l0=0.209 l_par=0 l_dau=3.54e+03
+ b=40.000 d=1e-07: e_par=0.3501 e_dau=0.2771 e_both=0.2771 [certified upper 0.2772, gap primal/dual 0.0e+00, #atoms 2]; gain(both vs best single)=0.0%; multipliers(both) l0=0.0685 l_par=0 l_dau=8.29e+04
+ b=40.000 d=1e-09: e_par=0.2485 e_dau=0.1751 e_both=0.1751 [certified upper 0.1751, gap primal/dual 0.0e+00, #atoms 2]; gain(both vs best single)=0.0%; multipliers(both) l0=0.0276 l_par=0 l_dau=3.07e+06
+ b=58.000 d=1e-03: e_par=0.8806 e_dau=0.9347 e_both=0.8806 [certified upper 0.8806, gap primal/dual 0.0e+00, #atoms 2]; gain(both vs best single)=0.0%; multipliers(both) l0=0.74 l_par=35.1 l_dau=0
+ b=58.000 d=1e-05: e_par=0.6914 e_dau=0.8411 e_both=0.6914 [certified upper 0.6915, gap primal/dual 1.1e-16, #atoms 2]; gain(both vs best single)=0.0%; multipliers(both) l0=0.447 l_par=3.08e+03 l_dau=0
+ b=58.000 d=1e-07: e_par=0.5221 e_dau=0.6250 e_both=0.4456 [certified upper 0.4457, gap primal/dual 0.0e+00, #atoms 3]; gain(both vs best single)=14.7%; multipliers(both) l0=0.178 l_par=0.586 l_dau=2.07e+05
+ b=58.000 d=1e-09: e_par=0.3964 e_dau=0.2914 e_both=0.2914 [certified upper 0.2915, gap primal/dual 0.0e+00, #atoms 2]; gain(both vs best single)=0.0%; multipliers(both) l0=0.0773 l_par=0 l_dau=7.63e+06
+ b=58.047 d=1e-03: e_par=0.8808 e_dau=0.9348 e_both=0.8808 [certified upper 0.8808, gap primal/dual 1.1e-16, #atoms 2]; gain(both vs best single)=0.0%; multipliers(both) l0=0.745 l_par=31.1 l_dau=0
+ b=58.047 d=1e-05: e_par=0.6918 e_dau=0.8413 e_both=0.6918 [certified upper 0.6919, gap primal/dual 1.1e-16, #atoms 2]; gain(both vs best single)=0.0%; multipliers(both) l0=0.453 l_par=2.55e+03 l_dau=0
+ b=58.047 d=1e-07: e_par=0.5226 e_dau=0.8310 e_both=0.4460 [certified upper 0.4461, gap primal/dual 5.6e-17, #atoms 3]; gain(both vs best single)=14.6%; multipliers(both) l0=0.178 l_par=0.645 l_dau=2.12e+05
+ b=58.047 d=1e-09: e_par=0.3967 e_dau=0.8308 e_both=0.2918 [certified upper 0.2919, gap primal/dual 1.3e-11, #atoms 2]; gain(both vs best single)=26.5%; multipliers(both) l0=0.0773 l_par=0.00772 l_dau=7.83e+06
+ b=70.000 d=1e-03: e_par=0.9220 e_dau=0.9587 e_both=0.9220 [certified upper 0.9220, gap primal/dual 1.1e-16, #atoms 2]; gain(both vs best single)=0.0%; multipliers(both) l0=0.826 l_par=23.9 l_dau=0
+ b=70.000 d=1e-05: e_par=0.7718 e_dau=0.8371 e_both=0.7718 [certified upper 0.7719, gap primal/dual 0.0e+00, #atoms 2]; gain(both vs best single)=0.0%; multipliers(both) l0=0.57 l_par=2.59e+03 l_dau=0
+ b=70.000 d=1e-07: e_par=0.6155 e_dau=0.5623 e_both=0.5623 [certified upper 0.5623, gap primal/dual 1.1e-16, #atoms 2]; gain(both vs best single)=0.0%; multipliers(both) l0=0.289 l_par=0 l_dau=2.72e+05
+ b=70.000 d=1e-09: e_par=0.4860 e_dau=0.3764 e_both=0.3764 [certified upper 0.3765, gap primal/dual 0.0e+00, #atoms 2]; gain(both vs best single)=0.0%; multipliers(both) l0=0.131 l_par=0 l_dau=1.07e+07
+  blind-depth floor E(1+w0^2)^(-1/2) = 0.8308459505817815
+=== (2) rates, two layers (diffusion-dominated synthetic set); beta=1, E=1, T=1 ===
+ nu=1.0 a=4 b=8: theta*_1=7.7274 theta*_2=5.0984; asymptotic e1/e2 = (th1/th2)^(2beta/nu) = 2.297
+   d=1e-02: e1=0.748 (e1/asy1=0.531)  e2=0.9495 (e2/asy2=1.549)  e1/e2=0.788
+   d=1e-04: e1=0.3452 (e1/asy1=0.981)  e2=0.4741 (e2/asy2=3.094)  e1/e2=0.728
+   d=1e-08: e1=0.1025 (e1/asy1=1.164)  e2=0.1054 (e2/asy2=2.751)  e1/e2=0.972
+   d=1e-12: e1=0.04607 (e1/asy1=1.178)  e2=0.03871 (e2/asy2=2.274)  e1/e2=1.190
+   d=1e-16: e1=0.0257 (e1/asy1=1.169)  e2=0.01903 (e2/asy2=1.987)  e1/e2=1.351
+   d=1e-20: e1=0.01627 (e1/asy1=1.156)  e2=0.01107 (e2/asy2=1.806)  e1/e2=1.471
+   d=1e-30: e1=0.007059 (e1/asy1=1.128)  e2=0.004235 (e2/asy2=1.555)  e1/e2=1.667
+ nu=0.8 a=4 b=8: theta*_1=7.7274 theta*_2=5.0984; asymptotic e1/e2 = (th1/th2)^(2beta/nu) = 2.828
+   d=1e-02: e1=0.8405 (e1/asy1=0.391)  e2=0.9833 (e2/asy2=1.295)  e1/e2=0.855
+   d=1e-04: e1=0.3677 (e1/asy1=0.969)  e2=0.5121 (e2/asy2=3.815)  e1/e2=0.718
+   d=1e-08: e1=0.08394 (e1/asy1=1.251)  e2=0.08406 (e2/asy2=3.543)  e1/e2=0.999
+   d=1e-12: e1=0.03111 (e1/asy1=1.278)  e2=0.02467 (e2/asy2=2.865)  e1/e2=1.261
+   d=1e-16: e1=0.01501 (e1/asy1=1.265)  e2=0.01023 (e2/asy2=2.439)  e1/e2=1.467
+   d=1e-20: e1=0.008461 (e1/asy1=1.246)  e2=0.005202 (e2/asy2=2.167)  e1/e2=1.626
+   d=1e-30: e1=0.002964 (e1/asy1=1.203)  e2=0.001563 (e2/asy2=1.794)  e1/e2=1.896
+=== (3) interior target T = Gamma_j(x0) (rate theorem(ii)-(iii)), one layer, diffusive test set, nu=0.8, b=50 (exact 2-atom formula) ===
+ target component 1 at x0=25: theta_T=15.811; zeta_par=0.500 zeta_dau=0.707
+   d=1e-02: e_par=0.09669 e_dau=0.1935  e_par/e_dau=0.500  e_dau/d=19.35
+   d=1e-04: e_par=0.008531 e_dau=0.02652  e_par/e_dau=0.322  e_dau/d=265.2  | local exponents par 0.527 dau 0.432
+   d=1e-06: e_par=0.0007269 e_dau=0.0004554  e_par/e_dau=1.596  e_dau/d=455.4  | local exponents par 0.535 dau 0.883
+   d=1e-08: e_par=6.207e-05 e_dau=6.23e-06  e_par/e_dau=9.962  e_dau/d=623  | local exponents par 0.534 dau 0.932
+   d=1e-10: e_par=5.367e-06 e_dau=1.458e-07  e_par/e_dau=36.816  e_dau/d=1458  | local exponents par 0.532 dau 0.815
+   d=1e-12: e_par=4.704e-07 e_dau=3.911e-09  e_par/e_dau=120.261  e_dau/d=3911  | local exponents par 0.529 dau 0.786
+   d=1e-14: e_par=4.175e-08 e_dau=1.149e-10  e_par/e_dau=363.221  e_dau/d=1.149e+04  | local exponents par 0.526 dau 0.766
+   d=1e-16: e_par=3.745e-09 e_dau=3.592e-12  e_par/e_dau=1042.473  e_dau/d=3.592e+04  | local exponents par 0.524 dau 0.753
+   d=1e-20: e_par=3.09e-11 e_dau=3.961e-15  e_par/e_dau=7801.144  e_dau/d=3.961e+05  | local exponents par 0.521 dau 0.739
+   d=1e-24: e_par=2.618e-13 e_dau=4.824e-18  e_par/e_dau=54256.824  e_dau/d=4.824e+06  | local exponents par 0.518 dau 0.729
+   cross-check LP vs 2-atom formula at d=1e-6 (daughter): 0.000455381 vs 0.000455381
+ target component 1 at x0=40: theta_T=25.298; zeta_par=0.800 zeta_dau=1.000
+   d=1e-02: e_par=0.02478 e_dau=0.07333  e_par/e_dau=0.338  e_dau/d=7.333
+   d=1e-04: e_par=0.0005921 e_dau=0.003358  e_par/e_dau=0.176  e_dau/d=33.58  | local exponents par 0.811 dau 0.670
+   d=1e-06: e_par=1.395e-05 e_dau=4.526e-05  e_par/e_dau=0.308  e_dau/d=45.26  | local exponents par 0.814 dau 0.935
+   d=1e-08: e_par=3.29e-07 e_dau=4.526e-07  e_par/e_dau=0.727  e_dau/d=45.26  | local exponents par 0.814 dau 1.000
+   d=1e-10: e_par=7.796e-09 e_dau=4.526e-09  e_par/e_dau=1.723  e_dau/d=45.26  | local exponents par 0.813 dau 1.000
+   d=1e-12: e_par=1.858e-10 e_dau=4.526e-11  e_par/e_dau=4.104  e_dau/d=45.26  | local exponents par 0.811 dau 1.000
+   d=1e-14: e_par=4.449e-12 e_dau=4.526e-13  e_par/e_dau=9.829  e_dau/d=45.26  | local exponents par 0.810 dau 1.000
+   d=1e-16: e_par=1.07e-13 e_dau=4.526e-15  e_par/e_dau=23.638  e_dau/d=45.26  | local exponents par 0.809 dau 1.000
+   d=1e-20: e_par=6.25e-17 e_dau=4.526e-19  e_par/e_dau=138.097  e_dau/d=45.26  | local exponents par 0.808 dau 1.000
+   d=1e-24: e_par=3.69e-20 e_dau=4.526e-23  e_par/e_dau=815.338  e_dau/d=45.26  | local exponents par 0.807 dau 1.000
+=== (4) Lipschitz constant for the set D=v=5, R=(3,1.5), k=(0.0116,0.0139), y=0.5, nu=0.8, b=50, x0=25 ===
+   d=1e-02: e_par/e_dau = 0.549
+   d=1e-04: e_par/e_dau = 1.665
+   d=1e-06: e_par/e_dau = 5.963

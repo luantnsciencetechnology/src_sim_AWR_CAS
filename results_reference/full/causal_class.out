@@ -1,0 +1,13 @@
+floor F = 0.91969 (non-causal = causal), F_+ = E/sqrt(2 + w(omega0)) = 0.56057 (proved lower bound, causal nonnegative)
+(a) b = b1, daughter only, Omega = omega0, delta -> data norm only
+   L=  1e+01 h: target/max||f0+-h|| = 0.22330 (-> F_+), target/||h|| = 0.60711 (-> F), ||G2 h||/max||f0+-h|| = 3.08e-03
+   L=  1e+02 h: target/max||f0+-h|| = 0.55356 (-> F_+), target/||h|| = 0.91751 (-> F), ||G2 h||/max||f0+-h|| = 3.24e-03
+   L=  1e+03 h: target/max||f0+-h|| = 0.56056 (-> F_+), target/||h|| = 0.91967 (-> F), ||G2 h||/max||f0+-h|| = 1.93e-04
+   L=  1e+04 h: target/max||f0+-h|| = 0.56057 (-> F_+), target/||h|| = 0.91969 (-> F), ||G2 h||/max||f0+-h|| = 1.91e-05
+   L=  1e+05 h: target/max||f0+-h|| = 0.56057 (-> F_+), target/||h|| = 0.91969 (-> F), ||G2 h||/max||f0+-h|| = 1.91e-06
+b=15.391  par: d=1e-02 nc 0.819 | causal>=0.812 pos>=0.540; d=1e-03 nc 0.738 | causal>=0.732 pos>=0.512; d=1e-04 nc 0.666 | causal>=0.659 pos>=0.486; d=1e-05 nc 0.603 | causal>=0.514 pos>=0.462; d=1e-06 nc 0.548 | causal>=0.514 pos>=0.416; d=1e-07 nc 0.499 | causal>=0.441 pos>=0.374; d=1e-08 nc 0.456 | causal>=0.441 pos>=0.374;
+b=15.391  dau: d=1e-02 nc 0.954 | causal>=0.950 pos>=0.569; d=1e-03 nc 0.926 | causal>=0.922 pos>=0.561; d=1e-04 nc 0.920 | causal>=0.920 pos>=0.561; d=1e-05 nc 0.920 | causal>=0.920 pos>=0.561; d=1e-06 nc 0.920 | causal>=0.920 pos>=0.561; d=1e-07 nc 0.920 | causal>=0.920 pos>=0.561; d=1e-08 nc 0.920 | causal>=0.920 pos>=0.561;
+b=15.391 both: d=1e-02 nc 0.819 | causal>=0.812 pos>=0.540; d=1e-03 nc 0.738 | causal>=0.732 pos>=0.512; d=1e-04 nc 0.666 | causal>=0.659 pos>=0.486; d=1e-05 nc 0.556 | causal>=0.514 pos>=0.416; d=1e-06 nc 0.470 | causal>=0.441 pos>=0.374; d=1e-07 nc 0.405 | causal>=0.384 pos>=0.337; d=1e-08 nc 0.354 | causal>=0.339 pos>=0.306;
+b=20.000  par: d=1e-02 nc 0.858 | causal>=0.857 pos>=0.548; d=1e-03 nc 0.791 | causal>=0.789 pos>=0.530; d=1e-04 nc 0.729 | causal>=0.721 pos>=0.509; d=1e-05 nc 0.674 | causal>=0.669 pos>=0.490; d=1e-06 nc 0.623 | causal>=0.610 pos>=0.462; d=1e-07 nc 0.578 | causal>=0.514 pos>=0.416; d=1e-08 nc 0.536 | causal>=0.514 pos>=0.416;
+b=20.000  dau: d=1e-02 nc 0.968 | causal>=0.965 pos>=0.572; d=1e-03 nc 0.872 | causal>=0.869 pos>=0.551; d=1e-04 nc 0.739 | causal>=0.732 pos>=0.516; d=1e-05 nc 0.624 | causal>=0.610 pos>=0.462; d=1e-06 nc 0.538 | causal>=0.514 pos>=0.416; d=1e-07 nc 0.471 | causal>=0.441 pos>=0.374; d=1e-08 nc 0.417 | causal>=0.384 pos>=0.337;
+b=20.000 both: d=1e-02 nc 0.858 | causal>=0.857 pos>=0.548; d=1e-03 nc 0.791 | causal>=0.789 pos>=0.530; d=1e-04 nc 0.729 | causal>=0.721 pos>=0.509; d=1e-05 nc 0.624 | causal>=0.610 pos>=0.462; d=1e-06 nc 0.538 | causal>=0.514 pos>=0.416; d=1e-07 nc 0.471 | causal>=0.441 pos>=0.374; d=1e-08 nc 0.417 | causal>=0.384 pos>=0.337;

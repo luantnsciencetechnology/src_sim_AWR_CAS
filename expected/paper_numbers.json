@@ -1,0 +1,3125 @@
+[
+ {
+  "where": "main.tex:110",
+  "text": "15.3",
+  "value": 15.3,
+  "tol": 0.050005,
+  "kind": "value",
+  "src": "Q:blindR_nu1_b1",
+  "note": ""
+ },
+ {
+  "where": "main.tex:110",
+  "text": "16",
+  "value": 16.0,
+  "tol": 0.50005,
+  "kind": "value",
+  "src": "Q:MR_blind_eta0.01_excess_pct",
+  "note": ""
+ },
+ {
+  "where": "main.tex:110",
+  "text": "5",
+  "value": 5.0,
+  "tol": 0.50005,
+  "kind": "value",
+  "src": "Q:MR_eta0.01_b10_gain_pct",
+  "note": ""
+ },
+ {
+  "where": "main.tex:110",
+  "text": "7",
+  "value": 7.0,
+  "tol": 0.50005,
+  "kind": "value",
+  "src": "Q:MR_eta0.01_b5_gain_pct",
+  "note": ""
+ },
+ {
+  "where": "main.tex:143",
+  "text": "15.26",
+  "value": 15.26,
+  "tol": 0.0050005,
+  "kind": "value",
+  "src": "Q:blindR_nu1_b1",
+  "note": ""
+ },
+ {
+  "where": "main.tex:143",
+  "text": "16",
+  "value": 16.0,
+  "tol": 0.50005,
+  "kind": "value",
+  "src": "Q:MR_blind_eta0.01_excess_pct",
+  "note": ""
+ },
+ {
+  "where": "main.tex:143",
+  "text": "2.7",
+  "value": 2.7,
+  "tol": 0.050005,
+  "kind": "value",
+  "src": "Q:MR_blind_eta0.01_halfwidth_cm",
+  "note": ""
+ },
+ {
+  "where": "main.tex:154",
+  "text": "5",
+  "value": 5.0,
+  "tol": 0.50005,
+  "kind": "value",
+  "src": "Q:MR_eta0.01_b10_gain_pct",
+  "note": ""
+ },
+ {
+  "where": "main.tex:143",
+  "text": "7",
+  "value": 7.0,
+  "tol": 0.50005,
+  "kind": "value",
+  "src": "Q:MR_eta0.01_b5_gain_pct",
+  "note": ""
+ },
+ {
+  "where": "main.tex:154",
+  "text": "0",
+  "value": 0.0,
+  "tol": 0.05,
+  "kind": "value",
+  "src": "Q:MR_eta0.01_gain_pct_bge20_max",
+  "note": ""
+ },
+ {
+  "where": "main.tex:154",
+  "text": "0",
+  "value": 0.0,
+  "tol": 0.05,
+  "kind": "value",
+  "src": "Q:MA_dge1e-4_gain_pct_max",
+  "note": ""
+ },
+ {
+  "where": "main.tex:143",
+  "text": "0.93",
+  "value": 0.93,
+  "tol": 0.0050005,
+  "kind": "value",
+  "src": "F:identifiability_ci_nitrif.json+identifiability_ci_disp.json|mn(min(v['unknown']['coverage_wald_q'], v['unknown']['coverage_wald_dk']) for v in J.values())",
+  "note": ""
+ },
+ {
+  "where": "main.tex:143",
+  "text": "0.99",
+  "value": 0.99,
+  "tol": 0.0050005,
+  "kind": "value",
+  "src": "F:identifiability_ci_nitrif.json+identifiability_ci_disp.json|mx(max(v['unknown']['coverage_wald_q'], v['unknown']['coverage_wald_dk']) for v in J.values())",
+  "note": ""
+ },
+ {
+  "where": "main.tex:143",
+  "text": "1.80",
+  "value": 1.8,
+  "tol": 0.0050005,
+  "kind": "value",
+  "src": "F:identifiability_ci_disp.json|J['disp b=50 eta=0.01']['unknown']['median_len_wald_q_log']",
+  "note": ""
+ },
+ {
+  "where": "main.tex:143",
+  "text": "0.30",
+  "value": 0.3,
+  "tol": 0.0050005,
+  "kind": "value",
+  "src": "F:identifiability_ci_disp.json|J['disp b=50 eta=0.01']['known']['median_len_wald_q_log']",
+  "note": ""
+ },
+ {
+  "where": "main.tex:143",
+  "text": "6",
+  "value": 6.0,
+  "tol": 0.5,
+  "kind": "value",
+  "src": "F:identifiability_ci_disp.json|J['disp b=50 eta=0.01']['unknown']['median_len_wald_q_log']/J['disp b=50 eta=0.01']['known']['median_len_wald_q_log']",
+  "note": "written \"six times\""
+ },
+ {
+  "where": "main.tex:173",
+  "text": "0.30",
+  "value": 0.3,
+  "tol": 0.0050005,
+  "kind": "value",
+  "src": "F:misspecification.json|mn(v['B_inf'] for k, v in J.items() if k.startswith('(b)'))",
+  "note": ""
+ },
+ {
+  "where": "main.tex:173",
+  "text": "0.47",
+  "value": 0.47,
+  "tol": 0.0050005,
+  "kind": "value",
+  "src": "F:misspecification.json|mx(v['B_inf'] for k, v in J.items() if k.startswith('(b)'))",
+  "note": ""
+ },
+ {
+  "where": "main.tex:205",
+  "text": "15.26",
+  "value": 15.26,
+  "tol": 0.0050005,
+  "kind": "value",
+  "src": "Q:blindR_nu1_b1",
+  "note": ""
+ },
+ {
+  "where": "main.tex:205",
+  "text": "0.71",
+  "value": 0.71,
+  "tol": 0.0050005,
+  "kind": "value",
+  "src": "Q:r_parent_b1",
+  "note": ""
+ },
+ {
+  "where": "main.tex:205",
+  "text": "0.055",
+  "value": 0.055,
+  "tol": 0.00050005,
+  "kind": "value",
+  "src": "Q:r_daughter_b1",
+  "note": ""
+ },
+ {
+  "where": "main.tex:205",
+  "text": "13",
+  "value": 13.0,
+  "tol": 0.5,
+  "kind": "value",
+  "src": "Q:abs_noise_ratio_b1",
+  "note": "\"about 13 times smaller\""
+ },
+ {
+  "where": "main.tex:205",
+  "text": "1.4",
+  "value": 1.4,
+  "tol": 0.050005,
+  "kind": "value",
+  "src": "Q:MA_eta_parent_pct_b1",
+  "note": ""
+ },
+ {
+  "where": "main.tex:205",
+  "text": "18",
+  "value": 18.0,
+  "tol": 0.50005,
+  "kind": "value",
+  "src": "Q:MA_eta_daughter_pct_b1",
+  "note": ""
+ },
+ {
+  "where": "main.tex:263",
+  "text": "7e-35",
+  "value": 7e-35,
+  "tol": 1e-35,
+  "kind": "upper",
+  "src": "T:symbol_bruteforce.txt|max rel\\. diff closed formula vs brute force[^:]*: ([0-9.e+-]+)",
+  "note": "upper bound: \"7e-35 or better\""
+ },
+ {
+  "where": "main.tex:263",
+  "text": "5.9e-3",
+  "value": 0.0059,
+  "tol": 5.0005e-05,
+  "kind": "value",
+  "src": "F:E1_full.json|J['fv_l1_vs_fourier'][0][2]",
+  "note": ""
+ },
+ {
+  "where": "main.tex:263",
+  "text": "2.4e-3",
+  "value": 0.0024,
+  "tol": 5.0005e-05,
+  "kind": "value",
+  "src": "F:E1_full.json|J['fv_l1_vs_fourier'][1][2]",
+  "note": ""
+ },
+ {
+  "where": "main.tex:263",
+  "text": "9.1e-4",
+  "value": 0.00091,
+  "tol": 5.000500000000001e-06,
+  "kind": "value",
+  "src": "F:E1_full.json|J['fv_l1_vs_fourier'][2][2]",
+  "note": ""
+ },
+ {
+  "where": "main.tex:263",
+  "text": "5.9e-3",
+  "value": 0.0059,
+  "tol": 5.0005e-05,
+  "kind": "value",
+  "src": "E:E1.json|J['fv_l1_vs_fourier'][0][2]",
+  "note": ""
+ },
+ {
+  "where": "main.tex:263",
+  "text": "2.4e-3",
+  "value": 0.0024,
+  "tol": 5.0005e-05,
+  "kind": "value",
+  "src": "E:E1.json|J['fv_l1_vs_fourier'][1][2]",
+  "note": ""
+ },
+ {
+  "where": "main.tex:344",
+  "text": "0.97",
+  "value": 0.97,
+  "tol": 0.0050005,
+  "kind": "value",
+  "src": "Q:twolayer_e1_over_e2_d1e-08",
+  "note": ""
+ },
+ {
+  "where": "main.tex:344",
+  "text": "1.35",
+  "value": 1.35,
+  "tol": 0.0050005,
+  "kind": "value",
+  "src": "Q:twolayer_e1_over_e2_d1e-16",
+  "note": ""
+ },
+ {
+  "where": "main.tex:344",
+  "text": "1.67",
+  "value": 1.67,
+  "tol": 0.0050005,
+  "kind": "value",
+  "src": "Q:twolayer_e1_over_e2_d1e-30",
+  "note": ""
+ },
+ {
+  "where": "main.tex:344",
+  "text": "2.30",
+  "value": 2.3,
+  "tol": 0.0050005,
+  "kind": "value",
+  "src": "Q:twolayer_asym_ratio",
+  "note": ""
+ },
+ {
+  "where": "main.tex:344",
+  "text": "1.13",
+  "value": 1.13,
+  "tol": 0.0050005,
+  "kind": "value",
+  "src": "Q:twolayer_over_asym_d1e-30_min",
+  "note": ""
+ },
+ {
+  "where": "main.tex:344",
+  "text": "1.8",
+  "value": 1.8,
+  "tol": 0.050005,
+  "kind": "value",
+  "src": "Q:twolayer_over_asym_d1e-30_max",
+  "note": "over nu = 1 and 0.8 and both channels (nu = 1 alone: 1.13--1.56)"
+ },
+ {
+  "where": "main.tex:371",
+  "text": "0.91969",
+  "value": 0.91969,
+  "tol": 5.000500000000001e-06,
+  "kind": "value",
+  "src": "Q:F_dirichlet",
+  "note": ""
+ },
+ {
+  "where": "main.tex:371",
+  "text": "0.56057",
+  "value": 0.56057,
+  "tol": 5.000500000000001e-06,
+  "kind": "value",
+  "src": "F:causal_class.json|J['floor_conv'][-1]['pos']",
+  "note": ""
+ },
+ {
+  "where": "main.tex:371",
+  "text": "0.99",
+  "value": 0.99,
+  "tol": 0.0050005,
+  "kind": "value",
+  "src": "F:causal_class.json|mn(r['LB_causal']/r['noncausal'] for k in J if k.startswith('b=') for r in J[k] if r['d'] >= 1e-4)",
+  "note": "lower end of e_c in [0.99e, e]"
+ },
+ {
+  "where": "main.tex:371",
+  "text": "0.6",
+  "value": 0.6,
+  "tol": 0.1,
+  "kind": "value",
+  "src": "F:causal_class.json|mn(r['LB_pos']/r['noncausal'] for k in J if k.startswith('b=') for r in J[k] if r['d'] >= 1e-4)",
+  "note": "\"e_+ >~ 0.6 e\""
+ },
+ {
+  "where": "main.tex:371",
+  "text": "14.7",
+  "value": 14.7,
+  "tol": 0.050005,
+  "kind": "value",
+  "src": "Q:period_dirichlet_h",
+  "note": ""
+ },
+ {
+  "where": "main.tex:432",
+  "text": "1.5e-4",
+  "value": 0.00015,
+  "tol": 5e-06,
+  "kind": "value",
+  "src": "F:flux_fig3.json|mx((r['both']-r['both_low'])/r['both'] for rows in J['gain'].values() for r in rows)",
+  "note": ""
+ },
+ {
+  "where": "main.tex:432",
+  "text": "315",
+  "value": 315.0,
+  "tol": 0.0,
+  "kind": "value",
+  "src": "F:flux_fig3.json|sum(len(rows) for rows in J['gain'].values())",
+  "note": ""
+ },
+ {
+  "where": "main.tex:432",
+  "text": "4e-10",
+  "value": 4e-10,
+  "tol": 0.0,
+  "kind": "upper",
+  "src": "F:prior_sensitivity.json|mx(r['both']-r['both_low'] for rows in J['gain'].values() for r in rows)",
+  "note": "upper bound: absolute width at most 4e-10"
+ },
+ {
+  "where": "main.tex:432",
+  "text": "8e-9",
+  "value": 8e-09,
+  "tol": 0.0,
+  "kind": "upper",
+  "src": "F:prior_sensitivity.json|mx((r['both']-r['both_low'])/r['both'] for rows in J['gain'].values() for r in rows)",
+  "note": "upper bound: relative width at most 8e-9"
+ },
+ {
+  "where": "main.tex:432",
+  "text": "0.585",
+  "value": 0.585,
+  "tol": 0.00050005,
+  "kind": "value",
+  "src": "F:lp_failure_demo.json|J[1]['U']['value']",
+  "note": "HiGHS illustration (negative result), not a reported optimal error"
+ },
+ {
+  "where": "main.tex:432",
+  "text": "0.582",
+  "value": 0.582,
+  "tol": 0.00050005,
+  "kind": "value",
+  "src": "F:lp_failure_demo.json|J[2]['U']['value']",
+  "note": "HiGHS illustration (negative result)"
+ },
+ {
+  "where": "main.tex:432",
+  "text": "0.556",
+  "value": 0.556,
+  "tol": 0.00050005,
+  "kind": "value",
+  "src": "F:lp_failure_demo.json|J[1]['certified'][1]",
+  "note": ""
+ },
+ {
+  "where": "main.tex:432",
+  "text": "0.405",
+  "value": 0.405,
+  "tol": 0.00050005,
+  "kind": "value",
+  "src": "F:lp_failure_demo.json|J[2]['certified'][1]",
+  "note": ""
+ },
+ {
+  "where": "main.tex:435",
+  "text": "15.259",
+  "value": 15.259,
+  "tol": 0.00050005,
+  "kind": "value",
+  "src": "Q:blindR_nu1_b1",
+  "note": ""
+ },
+ {
+  "where": "main.tex:435",
+  "text": "30.650",
+  "value": 30.65,
+  "tol": 0.00050005,
+  "kind": "value",
+  "src": "Q:blindR_nu1_b2",
+  "note": ""
+ },
+ {
+  "where": "main.tex:435",
+  "text": "46.040",
+  "value": 46.04,
+  "tol": 0.00050005,
+  "kind": "value",
+  "src": "Q:blindR_nu1_b3",
+  "note": ""
+ },
+ {
+  "where": "main.tex:435",
+  "text": "0.42558",
+  "value": 0.42558,
+  "tol": 5.000500000000001e-06,
+  "kind": "value",
+  "src": "Q:blindR_nu1_w1",
+  "note": ""
+ },
+ {
+  "where": "main.tex:435",
+  "text": "0.42625",
+  "value": 0.42625,
+  "tol": 5.000500000000001e-06,
+  "kind": "value",
+  "src": "Q:blindR_nu1_w2",
+  "note": ""
+ },
+ {
+  "where": "main.tex:435",
+  "text": "0.42648",
+  "value": 0.42648,
+  "tol": 5.000500000000001e-06,
+  "kind": "value",
+  "src": "Q:blindR_nu1_w3",
+  "note": ""
+ },
+ {
+  "where": "main.tex:435",
+  "text": "14.76",
+  "value": 14.76,
+  "tol": 0.0050005,
+  "kind": "value",
+  "src": "Q:period_flux_h",
+  "note": "2 pi / 0.42558"
+ },
+ {
+  "where": "main.tex:435",
+  "text": "15.391",
+  "value": 15.391,
+  "tol": 0.00050005,
+  "kind": "value",
+  "src": "Q:blindD_nu1_b1",
+  "note": ""
+ },
+ {
+  "where": "main.tex:435",
+  "text": "15.391",
+  "value": 15.391,
+  "tol": 0.00050005,
+  "kind": "value",
+  "src": "Q:blindD_nu1_b2/2",
+  "note": ""
+ },
+ {
+  "where": "main.tex:435",
+  "text": "0.426927",
+  "value": 0.426927,
+  "tol": 5.0005e-07,
+  "kind": "value",
+  "src": "Q:blindD_nu1_w0",
+  "note": ""
+ },
+ {
+  "where": "main.tex:435",
+  "text": "0.13123",
+  "value": 0.13123,
+  "tol": 5.000500000000001e-06,
+  "kind": "value",
+  "src": "F:robin_inlet.json|-J['1.0']['predicted_shift']",
+  "note": ""
+ },
+ {
+  "where": "main.tex:435",
+  "text": "0.13123",
+  "value": 0.13123,
+  "tol": 0.0003,
+  "kind": "value",
+  "src": "Q:blindR_nu1_shift3",
+  "note": "finite-n shift (n = 3) approaches the limit"
+ },
+ {
+  "where": "main.tex:435",
+  "text": "22.30",
+  "value": 22.3,
+  "tol": 0.0050005,
+  "kind": "value",
+  "src": "Q:blindD_nu0.9_b1",
+  "note": ""
+ },
+ {
+  "where": "main.tex:435",
+  "text": "31.577",
+  "value": 31.577,
+  "tol": 0.00050005,
+  "kind": "value",
+  "src": "Q:blindD_nu0.8_b1",
+  "note": ""
+ },
+ {
+  "where": "main.tex:435",
+  "text": "58.09",
+  "value": 58.09,
+  "tol": 0.0050005,
+  "kind": "value",
+  "src": "Q:blindD_nu0.6_b1",
+  "note": ""
+ },
+ {
+  "where": "main.tex:435",
+  "text": "31.419",
+  "value": 31.419,
+  "tol": 0.00050005,
+  "kind": "value",
+  "src": "Q:blindR_nu0.8_b1",
+  "note": ""
+ },
+ {
+  "where": "main.tex:435",
+  "text": "31.5774",
+  "value": 31.5774,
+  "tol": 5.0005e-05,
+  "kind": "value",
+  "src": "Q:blindD_nu0.8_tau0.1_b1",
+  "note": ""
+ },
+ {
+  "where": "main.tex:435",
+  "text": "31.5774",
+  "value": 31.5774,
+  "tol": 5.0005e-05,
+  "kind": "value",
+  "src": "Q:blindD_nu0.8_tau1_b1",
+  "note": ""
+ },
+ {
+  "where": "main.tex:435",
+  "text": "31.5774",
+  "value": 31.5774,
+  "tol": 5.0005e-05,
+  "kind": "value",
+  "src": "Q:blindD_nu0.8_tau10_b1",
+  "note": ""
+ },
+ {
+  "where": "main.tex:435",
+  "text": "0.08572",
+  "value": 0.08572,
+  "tol": 5.000500000000001e-06,
+  "kind": "value",
+  "src": "Q:blindD_nu0.8_tau0.1_w0",
+  "note": ""
+ },
+ {
+  "where": "main.tex:435",
+  "text": "0.15244",
+  "value": 0.15244,
+  "tol": 5.000500000000001e-06,
+  "kind": "value",
+  "src": "Q:blindD_nu0.8_tau1_w0",
+  "note": ""
+ },
+ {
+  "where": "main.tex:435",
+  "text": "0.27107",
+  "value": 0.27107,
+  "tol": 5.000500000000001e-06,
+  "kind": "value",
+  "src": "Q:blindD_nu0.8_tau10_w0",
+  "note": ""
+ },
+ {
+  "where": "main.tex:437",
+  "text": "0.3",
+  "value": 0.3,
+  "tol": 0.050005,
+  "kind": "upper",
+  "src": "F:rates_and_blind_zone.json|mx(abs(r['shift']) for rows in J['two_layer_robin'].values() for r in rows)",
+  "note": "upper bound \"at most 0.3 cm\""
+ },
+ {
+  "where": "main.tex:437",
+  "text": "1",
+  "value": 1.0,
+  "tol": 0.0,
+  "kind": "upper",
+  "src": "F:rates_and_blind_zone.json|100*mx(abs(r['shift'])/r['bD'] for rows in J['two_layer_robin'].values() for r in rows)",
+  "note": "upper bound \"less than 1 %\""
+ },
+ {
+  "where": "main.tex:437",
+  "text": "5.521",
+  "value": 5.521,
+  "tol": 0.00050005,
+  "kind": "value",
+  "src": "Q:blind_layer1only_a5_b",
+  "note": ""
+ },
+ {
+  "where": "main.tex:437",
+  "text": "10.162",
+  "value": 10.162,
+  "tol": 0.00050005,
+  "kind": "value",
+  "src": "Q:blind_layer1only_a10_b",
+  "note": ""
+ },
+ {
+  "where": "main.tex:437",
+  "text": "17.605",
+  "value": 17.605,
+  "tol": 0.00050005,
+  "kind": "value",
+  "src": "Q:blind_layer1only_a15_b",
+  "note": ""
+ },
+ {
+  "where": "main.tex:437",
+  "text": "20.718",
+  "value": 20.718,
+  "tol": 0.00050005,
+  "kind": "value",
+  "src": "Q:blind_layer1only_a20_b",
+  "note": ""
+ },
+ {
+  "where": "main.tex:437",
+  "text": "25.212",
+  "value": 25.212,
+  "tol": 0.00050005,
+  "kind": "value",
+  "src": "Q:blind_layer1only_a25_b",
+  "note": ""
+ },
+ {
+  "where": "main.tex:437",
+  "text": "1",
+  "value": 1.0,
+  "tol": 0.0,
+  "kind": "value",
+  "src": "Q:blind_layer1only_a10_n",
+  "note": "\"exactly one blind depth\""
+ },
+ {
+  "where": "main.tex:447",
+  "text": "35.168",
+  "value": 35.168,
+  "tol": 0.00050005,
+  "kind": "value",
+  "src": "Q:blind2_A_dirichlet_b1",
+  "note": ""
+ },
+ {
+  "where": "main.tex:448",
+  "text": "34.869",
+  "value": 34.869,
+  "tol": 0.00050005,
+  "kind": "value",
+  "src": "Q:blind2_A_flux_b1",
+  "note": ""
+ },
+ {
+  "where": "main.tex:449",
+  "text": "24.284",
+  "value": 24.284,
+  "tol": 0.00050005,
+  "kind": "value",
+  "src": "Q:blind2_B_dirichlet_b1",
+  "note": ""
+ },
+ {
+  "where": "main.tex:450",
+  "text": "24.146",
+  "value": 24.146,
+  "tol": 0.00050005,
+  "kind": "value",
+  "src": "Q:blind2_B_flux_b1",
+  "note": ""
+ },
+ {
+  "where": "main.tex:447",
+  "text": "35.168",
+  "value": 35.168,
+  "tol": 0.00050005,
+  "kind": "value",
+  "src": "F:rates_and_blind_zone.json|list(J['two_layer_robin'].values())[0][0]['bD']",
+  "note": ""
+ },
+ {
+  "where": "main.tex:447",
+  "text": "52.380",
+  "value": 52.38,
+  "tol": 0.00050005,
+  "kind": "value",
+  "src": "F:rates_and_blind_zone.json|list(J['two_layer_robin'].values())[0][1]['bD']",
+  "note": ""
+ },
+ {
+  "where": "main.tex:447",
+  "text": "69.088",
+  "value": 69.088,
+  "tol": 0.00050005,
+  "kind": "value",
+  "src": "F:rates_and_blind_zone.json|list(J['two_layer_robin'].values())[0][2]['bD']",
+  "note": ""
+ },
+ {
+  "where": "main.tex:447",
+  "text": "85.437",
+  "value": 85.437,
+  "tol": 0.00050005,
+  "kind": "value",
+  "src": "F:rates_and_blind_zone.json|list(J['two_layer_robin'].values())[0][3]['bD']",
+  "note": ""
+ },
+ {
+  "where": "main.tex:447",
+  "text": "101.54",
+  "value": 101.54,
+  "tol": 0.0050005,
+  "kind": "value",
+  "src": "F:rates_and_blind_zone.json|list(J['two_layer_robin'].values())[0][4]['bD']",
+  "note": ""
+ },
+ {
+  "where": "main.tex:447",
+  "text": "117.48",
+  "value": 117.48,
+  "tol": 0.0050005,
+  "kind": "value",
+  "src": "F:rates_and_blind_zone.json|list(J['two_layer_robin'].values())[0][5]['bD']",
+  "note": ""
+ },
+ {
+  "where": "main.tex:448",
+  "text": "34.869",
+  "value": 34.869,
+  "tol": 0.00050005,
+  "kind": "value",
+  "src": "F:rates_and_blind_zone.json|list(J['two_layer_robin'].values())[0][0]['bR']",
+  "note": ""
+ },
+ {
+  "where": "main.tex:448",
+  "text": "52.268",
+  "value": 52.268,
+  "tol": 0.00050005,
+  "kind": "value",
+  "src": "F:rates_and_blind_zone.json|list(J['two_layer_robin'].values())[0][1]['bR']",
+  "note": ""
+ },
+ {
+  "where": "main.tex:448",
+  "text": "69.070",
+  "value": 69.07,
+  "tol": 0.00050005,
+  "kind": "value",
+  "src": "F:rates_and_blind_zone.json|list(J['two_layer_robin'].values())[0][2]['bR']",
+  "note": ""
+ },
+ {
+  "where": "main.tex:448",
+  "text": "85.468",
+  "value": 85.468,
+  "tol": 0.00050005,
+  "kind": "value",
+  "src": "F:rates_and_blind_zone.json|list(J['two_layer_robin'].values())[0][3]['bR']",
+  "note": ""
+ },
+ {
+  "where": "main.tex:448",
+  "text": "101.598",
+  "value": 101.598,
+  "tol": 0.00050005,
+  "kind": "value",
+  "src": "F:rates_and_blind_zone.json|list(J['two_layer_robin'].values())[0][4]['bR']",
+  "note": ""
+ },
+ {
+  "where": "main.tex:448",
+  "text": "117.547",
+  "value": 117.547,
+  "tol": 0.00050005,
+  "kind": "value",
+  "src": "F:rates_and_blind_zone.json|list(J['two_layer_robin'].values())[0][5]['bR']",
+  "note": ""
+ },
+ {
+  "where": "main.tex:449",
+  "text": "24.284",
+  "value": 24.284,
+  "tol": 0.00050005,
+  "kind": "value",
+  "src": "F:rates_and_blind_zone.json|list(J['two_layer_robin'].values())[1][0]['bD']",
+  "note": ""
+ },
+ {
+  "where": "main.tex:449",
+  "text": "40.080",
+  "value": 40.08,
+  "tol": 0.00050005,
+  "kind": "value",
+  "src": "F:rates_and_blind_zone.json|list(J['two_layer_robin'].values())[1][1]['bD']",
+  "note": ""
+ },
+ {
+  "where": "main.tex:449",
+  "text": "55.713",
+  "value": 55.713,
+  "tol": 0.00050005,
+  "kind": "value",
+  "src": "F:rates_and_blind_zone.json|list(J['two_layer_robin'].values())[1][2]['bD']",
+  "note": ""
+ },
+ {
+  "where": "main.tex:449",
+  "text": "71.262",
+  "value": 71.262,
+  "tol": 0.00050005,
+  "kind": "value",
+  "src": "F:rates_and_blind_zone.json|list(J['two_layer_robin'].values())[1][3]['bD']",
+  "note": ""
+ },
+ {
+  "where": "main.tex:449",
+  "text": "86.763",
+  "value": 86.763,
+  "tol": 0.00050005,
+  "kind": "value",
+  "src": "F:rates_and_blind_zone.json|list(J['two_layer_robin'].values())[1][4]['bD']",
+  "note": ""
+ },
+ {
+  "where": "main.tex:450",
+  "text": "24.146",
+  "value": 24.146,
+  "tol": 0.00050005,
+  "kind": "value",
+  "src": "F:rates_and_blind_zone.json|list(J['two_layer_robin'].values())[1][0]['bR']",
+  "note": ""
+ },
+ {
+  "where": "main.tex:450",
+  "text": "39.993",
+  "value": 39.993,
+  "tol": 0.00050005,
+  "kind": "value",
+  "src": "F:rates_and_blind_zone.json|list(J['two_layer_robin'].values())[1][1]['bR']",
+  "note": ""
+ },
+ {
+  "where": "main.tex:450",
+  "text": "55.652",
+  "value": 55.652,
+  "tol": 0.00050005,
+  "kind": "value",
+  "src": "F:rates_and_blind_zone.json|list(J['two_layer_robin'].values())[1][2]['bR']",
+  "note": ""
+ },
+ {
+  "where": "main.tex:450",
+  "text": "71.216",
+  "value": 71.216,
+  "tol": 0.00050005,
+  "kind": "value",
+  "src": "F:rates_and_blind_zone.json|list(J['two_layer_robin'].values())[1][3]['bR']",
+  "note": ""
+ },
+ {
+  "where": "main.tex:450",
+  "text": "86.727",
+  "value": 86.727,
+  "tol": 0.00050005,
+  "kind": "value",
+  "src": "F:rates_and_blind_zone.json|list(J['two_layer_robin'].values())[1][4]['bR']",
+  "note": ""
+ },
+ {
+  "where": "main.tex:455",
+  "text": "15.26",
+  "value": 15.26,
+  "tol": 0.0050005,
+  "kind": "value",
+  "src": "Q:blindR_nu1_b1",
+  "note": ""
+ },
+ {
+  "where": "main.tex:455",
+  "text": "0.924",
+  "value": 0.924,
+  "tol": 0.00050005,
+  "kind": "value",
+  "src": "Q:MR_blind_eta0.01_e_b1",
+  "note": ""
+ },
+ {
+  "where": "main.tex:455",
+  "text": "0.798",
+  "value": 0.798,
+  "tol": 0.00050005,
+  "kind": "value",
+  "src": "Q:MR_blind_eta0.01_eref",
+  "note": ""
+ },
+ {
+  "where": "main.tex:455",
+  "text": "15.8",
+  "value": 15.8,
+  "tol": 0.050005,
+  "kind": "value",
+  "src": "Q:MR_blind_eta0.01_excess_pct",
+  "note": ""
+ },
+ {
+  "where": "main.tex:455",
+  "text": "2.7",
+  "value": 2.7,
+  "tol": 0.050005,
+  "kind": "value",
+  "src": "Q:MR_blind_eta0.01_halfwidth_cm",
+  "note": ""
+ },
+ {
+  "where": "main.tex:455",
+  "text": "1.4",
+  "value": 1.4,
+  "tol": 0.050005,
+  "kind": "value",
+  "src": "Q:MR_blind_eta0.01_halfwidth_cm/2",
+  "note": ""
+ },
+ {
+  "where": "main.tex:455",
+  "text": "8",
+  "value": 8.0,
+  "tol": 0.5,
+  "kind": "value",
+  "src": "F:rates_and_blind_zone.json|J['mr_robin']['rows'][2]['width_5pct']",
+  "note": "\"about 8 cm\""
+ },
+ {
+  "where": "main.tex:455",
+  "text": "25",
+  "value": 25.0,
+  "tol": 0.50005,
+  "kind": "value",
+  "src": "Q:MR_blind_eta0.005_excess_pct",
+  "note": ""
+ },
+ {
+  "where": "main.tex:455",
+  "text": "1.4",
+  "value": 1.4,
+  "tol": 0.050005,
+  "kind": "value",
+  "src": "Q:MR_blind_eta0.005_halfwidth_cm",
+  "note": ""
+ },
+ {
+  "where": "main.tex:455",
+  "text": "44",
+  "value": 44.0,
+  "tol": 0.50005,
+  "kind": "value",
+  "src": "Q:MR_blind_eta0.001_excess_pct",
+  "note": ""
+ },
+ {
+  "where": "main.tex:455",
+  "text": "0.3",
+  "value": 0.3,
+  "tol": 0.050005,
+  "kind": "value",
+  "src": "Q:MR_blind_eta0.001_halfwidth_cm",
+  "note": ""
+ },
+ {
+  "where": "main.tex:455",
+  "text": "1",
+  "value": 1.0,
+  "tol": 0.0,
+  "kind": "upper",
+  "src": "F:rates_and_blind_zone.json|100*J['mr_robin']['rows'][0]['excess']",
+  "note": "upper bound \"below 1 %\" at 5 % noise"
+ },
+ {
+  "where": "main.tex:455",
+  "text": "5.3186e-4",
+  "value": 0.00053186,
+  "tol": 5e-09,
+  "kind": "value",
+  "src": "Q:cb_dirichlet",
+  "note": ""
+ },
+ {
+  "where": "main.tex:455",
+  "text": "1",
+  "value": 1.0,
+  "tol": 0.0,
+  "kind": "upper",
+  "src": "F:prior_sensitivity.json|100*([r['edau_b1']/r['eref']-1 for r in J['band']['beta=1,tc=1'] if r['d'] == 1e-2][0])",
+  "note": "upper bound \"below 1 %\" (MA, 1e-2)"
+ },
+ {
+  "where": "main.tex:455",
+  "text": "5",
+  "value": 5.0,
+  "tol": 0.50005,
+  "kind": "value",
+  "src": "F:prior_sensitivity.json|100*([r['edau_b1']/r['eref']-1 for r in J['band']['beta=1,tc=1'] if r['d'] == 1e-3][0])",
+  "note": ""
+ },
+ {
+  "where": "main.tex:455",
+  "text": "37",
+  "value": 37.0,
+  "tol": 0.50005,
+  "kind": "value",
+  "src": "F:prior_sensitivity.json|100*([r['edau_b1']/r['eref']-1 for r in J['band']['beta=1,tc=1'] if r['d'] == 1e-4][0])",
+  "note": ""
+ },
+ {
+  "where": "main.tex:455",
+  "text": "1.05",
+  "value": 1.05,
+  "tol": 0.0050005,
+  "kind": "value",
+  "src": "F:near_blind_band_local.json|mn(r['ratio'] for r in J['1.0'])",
+  "note": ""
+ },
+ {
+  "where": "main.tex:455",
+  "text": "1.14",
+  "value": 1.14,
+  "tol": 0.0050005,
+  "kind": "value",
+  "src": "F:near_blind_band_local.json|mx(r['ratio'] for r in J['1.0'])",
+  "note": ""
+ },
+ {
+  "where": "main.tex:455",
+  "text": "4.4",
+  "value": 4.4,
+  "tol": 0.050005,
+  "kind": "value",
+  "src": "F:near_blind_band_local.json|[r['width'] for r in J['1.0'] if r['delta'] == 1e-3][0]",
+  "note": ""
+ },
+ {
+  "where": "main.tex:455",
+  "text": "0.54",
+  "value": 0.54,
+  "tol": 0.0050005,
+  "kind": "value",
+  "src": "F:near_blind_band_local.json|[r['width'] for r in J['1.0'] if r['delta'] == 1e-4][0]",
+  "note": ""
+ },
+ {
+  "where": "main.tex:455",
+  "text": "8",
+  "value": 8.0,
+  "tol": 0.5,
+  "kind": "upper",
+  "src": "F:prior_sensitivity.json|100*mx(r['edau_b1']/r['eref']-1 for k in J['band'] if k.endswith('tc=0.1') for r in J['band'][k])",
+  "note": "upper bound \"at most 8 %\" (all priors with t_c = 0.1 h, Dirichlet)"
+ },
+ {
+  "where": "main.tex:455",
+  "text": "4",
+  "value": 4.0,
+  "tol": 0.5,
+  "kind": "upper",
+  "src": "F:prior_sensitivity.json|100*mx(r['edau_b1']/r['eref']-1 for r in J['band']['beta=1,tc=0.1'])",
+  "note": "upper bound \"4 % for beta = 1\""
+ },
+ {
+  "where": "main.tex:465",
+  "text": "7.2",
+  "value": 7.2,
+  "tol": 0.050005,
+  "kind": "value",
+  "src": "Q:MR_eta0.01_b5_gain_pct",
+  "note": ""
+ },
+ {
+  "where": "main.tex:465",
+  "text": "5.45",
+  "value": 5.45,
+  "tol": 0.0050005,
+  "kind": "value",
+  "src": "Q:MR_eta0.01_b10_gain_pct",
+  "note": ""
+ },
+ {
+  "where": "main.tex:465",
+  "text": "2.7",
+  "value": 2.7,
+  "tol": 0.050005,
+  "kind": "value",
+  "src": "Q:MR_eta0.01_bb1_gain_pct",
+  "note": ""
+ },
+ {
+  "where": "main.tex:465",
+  "text": "0",
+  "value": 0.0,
+  "tol": 0.05,
+  "kind": "value",
+  "src": "Q:MR_eta0.01_gain_pct_bge20_max",
+  "note": ""
+ },
+ {
+  "where": "main.tex:465",
+  "text": "1.4",
+  "value": 1.4,
+  "tol": 0.050005,
+  "kind": "value",
+  "src": "Q:MR_eta0.05_gain_pct_max",
+  "note": ""
+ },
+ {
+  "where": "main.tex:465",
+  "text": "0.93",
+  "value": 0.93,
+  "tol": 0.0050005,
+  "kind": "value",
+  "src": "Q:MR_eta0.01_b5_dau_over_par",
+  "note": ""
+ },
+ {
+  "where": "main.tex:465",
+  "text": "0.95",
+  "value": 0.95,
+  "tol": 0.0050005,
+  "kind": "value",
+  "src": "Q:MR_eta0.01_b10_dau_over_par",
+  "note": ""
+ },
+ {
+  "where": "main.tex:465",
+  "text": "25",
+  "value": 25.0,
+  "tol": 0.5,
+  "kind": "value",
+  "src": "Q:abs_noise_ratio_b5",
+  "note": "\"about 25 ... times smaller\" at 5 cm"
+ },
+ {
+  "where": "main.tex:465",
+  "text": "16",
+  "value": 16.0,
+  "tol": 0.5,
+  "kind": "value",
+  "src": "Q:abs_noise_ratio_b10",
+  "note": "\"about ... 16 times smaller\" at 10 cm"
+ },
+ {
+  "where": "main.tex:465",
+  "text": "0",
+  "value": 0.0,
+  "tol": 0.05,
+  "kind": "value",
+  "src": "Q:MA_dge1e-4_gain_pct_max",
+  "note": ""
+ },
+ {
+  "where": "main.tex:465",
+  "text": "1.08",
+  "value": 1.08,
+  "tol": 0.0050005,
+  "kind": "value",
+  "src": "Q:MA_d0.01_dau_over_par_min",
+  "note": ""
+ },
+ {
+  "where": "main.tex:465",
+  "text": "1.47",
+  "value": 1.47,
+  "tol": 0.0050005,
+  "kind": "value",
+  "src": "Q:MA_d0.01_dau_over_par_max",
+  "note": ""
+ },
+ {
+  "where": "main.tex:465",
+  "text": "1.01",
+  "value": 1.01,
+  "tol": 0.0050005,
+  "kind": "value",
+  "src": "Q:MA_d0.0001_dau_over_par_min",
+  "note": ""
+ },
+ {
+  "where": "main.tex:465",
+  "text": "1.38",
+  "value": 1.38,
+  "tol": 0.0050005,
+  "kind": "value",
+  "src": "Q:MA_d0.0001_dau_over_par_max",
+  "note": ""
+ },
+ {
+  "where": "main.tex:465",
+  "text": "0",
+  "value": 0.0,
+  "tol": 0.05,
+  "kind": "value",
+  "src": "F:flux_fig3.json|100*mx(r['gain'] for rows in J['gain'].values() for r in rows if r['d'] >= 1e-4)",
+  "note": "all nine priors"
+ },
+ {
+  "where": "main.tex:467",
+  "text": "2.3",
+  "value": 2.3,
+  "tol": 0.050005,
+  "kind": "value",
+  "src": "F:flux_fig3.json|100*mn(mx(r['gain'] for r in rows if r['d'] <= 1e-5) for rows in J['gain'].values())",
+  "note": "range of the gain at delta <= 1e-5 over the priors"
+ },
+ {
+  "where": "main.tex:467",
+  "text": "37",
+  "value": 37.0,
+  "tol": 0.50005,
+  "kind": "value",
+  "src": "F:flux_fig3.json|100*mx(r['gain'] for rows in J['gain'].values() for r in rows if r['d'] <= 1e-5)",
+  "note": ""
+ },
+ {
+  "where": "main.tex:467",
+  "text": "0.9995",
+  "value": 0.9995,
+  "tol": 0.0001,
+  "kind": "value",
+  "src": "Q:F_flux_prior_max",
+  "note": ""
+ },
+ {
+  "where": "main.tex:467",
+  "text": "0.052",
+  "value": 0.052,
+  "tol": 0.00050005,
+  "kind": "value",
+  "src": "Q:F_flux_prior_min",
+  "note": ""
+ },
+ {
+  "where": "main.tex:467",
+  "text": "0.31447",
+  "value": 0.31447,
+  "tol": 5.000500000000001e-06,
+  "kind": "value",
+  "src": "Q:cert_b1_both_low_d1e-09",
+  "note": ""
+ },
+ {
+  "where": "main.tex:467",
+  "text": "0.31450",
+  "value": 0.3145,
+  "tol": 5.000500000000001e-06,
+  "kind": "value",
+  "src": "Q:cert_b1_both_up_d1e-09",
+  "note": ""
+ },
+ {
+  "where": "main.tex:467",
+  "text": "0",
+  "value": 0.0,
+  "tol": 0.05,
+  "kind": "value",
+  "src": "Q:cert_b1_gain_pct_d0.001",
+  "note": ""
+ },
+ {
+  "where": "main.tex:467",
+  "text": "7.9",
+  "value": 7.9,
+  "tol": 0.050005,
+  "kind": "value",
+  "src": "Q:cert_b1_gain_pct_d1e-05",
+  "note": ""
+ },
+ {
+  "where": "main.tex:467",
+  "text": "18.9",
+  "value": 18.9,
+  "tol": 0.050005,
+  "kind": "value",
+  "src": "Q:cert_b1_gain_pct_d1e-07",
+  "note": ""
+ },
+ {
+  "where": "main.tex:467",
+  "text": "25.2",
+  "value": 25.2,
+  "tol": 0.050005,
+  "kind": "value",
+  "src": "Q:cert_b1_gain_pct_d1e-09",
+  "note": ""
+ },
+ {
+  "where": "main.tex:472",
+  "text": "1.5e-4",
+  "value": 0.00015,
+  "tol": 0.0,
+  "kind": "upper",
+  "src": "Q:cert_b1_max_rel_gap",
+  "note": "upper bound (largest relative gap)"
+ },
+ {
+  "where": "main.tex:475",
+  "text": "79",
+  "value": 79.0,
+  "tol": 0.5,
+  "kind": "value",
+  "src": "Q:koc_from_log190",
+  "note": ""
+ },
+ {
+  "where": "main.tex:475",
+  "text": "4.0",
+  "value": 4.0,
+  "tol": 0.050005,
+  "kind": "value",
+  "src": "E:E8.json|J['nitrification_nu1']['parent_delta0.001'][int(np.argmin(np.abs(np.array(J['nitrification_nu1']['omega'])-2.45)))]",
+  "note": ""
+ },
+ {
+  "where": "main.tex:475",
+  "text": "8.5",
+  "value": 8.5,
+  "tol": 0.050005,
+  "kind": "value",
+  "src": "E:E8.json|J['nitrification_nu1']['parent_delta1e-06'][int(np.argmin(np.abs(np.array(J['nitrification_nu1']['omega'])-2.45)))]",
+  "note": ""
+ },
+ {
+  "where": "main.tex:475",
+  "text": "0",
+  "value": 0.0,
+  "tol": 0.05,
+  "kind": "value",
+  "src": "E:E8.json|J['nitrification_nu1']['daughter_delta0.001'][int(np.argmin(np.abs(np.array(J['nitrification_nu1']['omega'])-2.45)))]",
+  "note": ""
+ },
+ {
+  "where": "main.tex:475",
+  "text": "9.5",
+  "value": 9.5,
+  "tol": 0.050005,
+  "kind": "value",
+  "src": "E:E8.json|J['nitrification_nu1']['daughter_delta1e-06'][int(np.argmin(np.abs(np.array(J['nitrification_nu1']['omega'])-2.45)))]",
+  "note": ""
+ },
+ {
+  "where": "main.tex:475",
+  "text": "2.45",
+  "value": 2.45,
+  "tol": 0.0050005,
+  "kind": "value",
+  "src": "E:E8.json|J['nitrification_nu1']['omega'][int(np.argmin(np.abs(np.array(J['nitrification_nu1']['omega'])-2.45)))]",
+  "note": ""
+ },
+ {
+  "where": "main.tex:478",
+  "text": "150",
+  "value": 150.0,
+  "tol": 0.0,
+  "kind": "value",
+  "src": "F:identifiability_ci_nitrif.json|J['vG b=50 eta=0.01']['unknown']['nrep_wald']",
+  "note": ""
+ },
+ {
+  "where": "main.tex:478",
+  "text": "40",
+  "value": 40.0,
+  "tol": 0.0,
+  "kind": "value",
+  "src": "F:identifiability_ci_nitrif.json|J['vG b=50 eta=0.01']['unknown']['nrep_prof']",
+  "note": ""
+ },
+ {
+  "where": "main.tex:488",
+  "text": "0.95",
+  "value": 0.95,
+  "tol": 0.0050005,
+  "kind": "value",
+  "src": "F:identifiability_ci_nitrif.json|J['vG b=50 eta=0.01']['unknown']['coverage_wald_q']",
+  "note": ""
+ },
+ {
+  "where": "main.tex:488",
+  "text": "0.97",
+  "value": 0.97,
+  "tol": 0.0050005,
+  "kind": "value",
+  "src": "F:identifiability_ci_nitrif.json|J['vG b=50 eta=0.01']['unknown']['coverage_wald_dk']",
+  "note": ""
+ },
+ {
+  "where": "main.tex:488",
+  "text": "0.17",
+  "value": 0.17,
+  "tol": 0.01,
+  "kind": "value",
+  "src": "F:identifiability_ci_nitrif.json|J['vG b=50 eta=0.01']['unknown']['median_len_wald_q_log']",
+  "note": "two decimals; varies by up to 0.002 between BLAS kernels"
+ },
+ {
+  "where": "main.tex:488",
+  "text": "11",
+  "value": 11.0,
+  "tol": 0.5,
+  "kind": "value",
+  "src": "F:identifiability_ci_nitrif.json|J['vG b=50 eta=0.01']['unknown']['median_len_prof_log'][0]",
+  "note": "whole log units"
+ },
+ {
+  "where": "main.tex:488",
+  "text": "12",
+  "value": 12.0,
+  "tol": 0.5,
+  "kind": "value",
+  "src": "F:identifiability_ci_nitrif.json|J['vG b=50 eta=0.01']['unknown']['median_len_prof_log'][2]",
+  "note": "whole log units"
+ },
+ {
+  "where": "main.tex:489",
+  "text": "0.93",
+  "value": 0.93,
+  "tol": 0.0050005,
+  "kind": "value",
+  "src": "F:identifiability_ci_nitrif.json|J['vG b=50 eta=0.01']['known']['coverage_wald_q']",
+  "note": ""
+ },
+ {
+  "where": "main.tex:489",
+  "text": "0.96",
+  "value": 0.96,
+  "tol": 0.0050005,
+  "kind": "value",
+  "src": "F:identifiability_ci_nitrif.json|J['vG b=50 eta=0.01']['known']['coverage_wald_dk']",
+  "note": ""
+ },
+ {
+  "where": "main.tex:489",
+  "text": "0.16",
+  "value": 0.16,
+  "tol": 0.01,
+  "kind": "value",
+  "src": "F:identifiability_ci_nitrif.json|J['vG b=50 eta=0.01']['known']['median_len_wald_q_log']",
+  "note": "two decimals; varies by up to 0.002 between BLAS kernels"
+ },
+ {
+  "where": "main.tex:489",
+  "text": "0.01",
+  "value": 0.01,
+  "tol": 0.0050005,
+  "kind": "value",
+  "src": "F:identifiability_ci_nitrif.json|J['vG b=50 eta=0.01']['known']['median_len_prof_log'][0]",
+  "note": ""
+ },
+ {
+  "where": "main.tex:489",
+  "text": "0.16",
+  "value": 0.16,
+  "tol": 0.0050005,
+  "kind": "value",
+  "src": "F:identifiability_ci_nitrif.json|J['vG b=50 eta=0.01']['known']['median_len_prof_log'][2]",
+  "note": ""
+ },
+ {
+  "where": "main.tex:490",
+  "text": "0.99",
+  "value": 0.99,
+  "tol": 0.0050005,
+  "kind": "value",
+  "src": "F:identifiability_ci_nitrif.json|J['vG b=200 eta=0.01']['unknown']['coverage_wald_q']",
+  "note": ""
+ },
+ {
+  "where": "main.tex:490",
+  "text": "0.98",
+  "value": 0.98,
+  "tol": 0.0050005,
+  "kind": "value",
+  "src": "F:identifiability_ci_nitrif.json|J['vG b=200 eta=0.01']['unknown']['coverage_wald_dk']",
+  "note": ""
+ },
+ {
+  "where": "main.tex:490",
+  "text": "0.15",
+  "value": 0.15,
+  "tol": 0.01,
+  "kind": "value",
+  "src": "F:identifiability_ci_nitrif.json|J['vG b=200 eta=0.01']['unknown']['median_len_wald_q_log']",
+  "note": "two decimals; varies by up to 0.002 between BLAS kernels"
+ },
+ {
+  "where": "main.tex:490",
+  "text": "9",
+  "value": 9.0,
+  "tol": 0.5,
+  "kind": "value",
+  "src": "F:identifiability_ci_nitrif.json|J['vG b=200 eta=0.01']['unknown']['median_len_prof_log'][0]",
+  "note": "whole log units"
+ },
+ {
+  "where": "main.tex:490",
+  "text": "14",
+  "value": 14.0,
+  "tol": 0.5,
+  "kind": "value",
+  "src": "F:identifiability_ci_nitrif.json|J['vG b=200 eta=0.01']['unknown']['median_len_prof_log'][2]",
+  "note": "whole log units"
+ },
+ {
+  "where": "main.tex:491",
+  "text": "0.97",
+  "value": 0.97,
+  "tol": 0.0050005,
+  "kind": "value",
+  "src": "F:identifiability_ci_nitrif.json|J['vG b=200 eta=0.01']['known']['coverage_wald_q']",
+  "note": ""
+ },
+ {
+  "where": "main.tex:491",
+  "text": "0.98",
+  "value": 0.98,
+  "tol": 0.0050005,
+  "kind": "value",
+  "src": "F:identifiability_ci_nitrif.json|J['vG b=200 eta=0.01']['known']['coverage_wald_dk']",
+  "note": ""
+ },
+ {
+  "where": "main.tex:491",
+  "text": "0.14",
+  "value": 0.14,
+  "tol": 0.01,
+  "kind": "value",
+  "src": "F:identifiability_ci_nitrif.json|J['vG b=200 eta=0.01']['known']['median_len_wald_q_log']",
+  "note": "two decimals; varies by up to 0.002 between BLAS kernels"
+ },
+ {
+  "where": "main.tex:491",
+  "text": "0.00",
+  "value": 0.0,
+  "tol": 0.0050005,
+  "kind": "value",
+  "src": "F:identifiability_ci_nitrif.json|J['vG b=200 eta=0.01']['known']['median_len_prof_log'][0]",
+  "note": ""
+ },
+ {
+  "where": "main.tex:491",
+  "text": "0.15",
+  "value": 0.15,
+  "tol": 0.0050005,
+  "kind": "value",
+  "src": "F:identifiability_ci_nitrif.json|J['vG b=200 eta=0.01']['known']['median_len_prof_log'][2]",
+  "note": ""
+ },
+ {
+  "where": "main.tex:492",
+  "text": "0.94",
+  "value": 0.94,
+  "tol": 0.0050005,
+  "kind": "value",
+  "src": "F:identifiability_ci_nitrif.json|J['vG b=200 eta=0.05']['unknown']['coverage_wald_q']",
+  "note": ""
+ },
+ {
+  "where": "main.tex:492",
+  "text": "0.93",
+  "value": 0.93,
+  "tol": 0.0050005,
+  "kind": "value",
+  "src": "F:identifiability_ci_nitrif.json|J['vG b=200 eta=0.05']['unknown']['coverage_wald_dk']",
+  "note": ""
+ },
+ {
+  "where": "main.tex:492",
+  "text": "0.73",
+  "value": 0.73,
+  "tol": 0.01,
+  "kind": "value",
+  "src": "F:identifiability_ci_nitrif.json|J['vG b=200 eta=0.05']['unknown']['median_len_wald_q_log']",
+  "note": "two decimals; varies by up to 0.002 between BLAS kernels"
+ },
+ {
+  "where": "main.tex:492",
+  "text": "10",
+  "value": 10.0,
+  "tol": 0.5,
+  "kind": "value",
+  "src": "F:identifiability_ci_nitrif.json|J['vG b=200 eta=0.05']['unknown']['median_len_prof_log'][0]",
+  "note": "whole log units"
+ },
+ {
+  "where": "main.tex:492",
+  "text": "15",
+  "value": 15.0,
+  "tol": 0.5,
+  "kind": "value",
+  "src": "F:identifiability_ci_nitrif.json|J['vG b=200 eta=0.05']['unknown']['median_len_prof_log'][2]",
+  "note": "whole log units"
+ },
+ {
+  "where": "main.tex:493",
+  "text": "0.97",
+  "value": 0.97,
+  "tol": 0.0050005,
+  "kind": "value",
+  "src": "F:identifiability_ci_nitrif.json|J['vG b=200 eta=0.05']['known']['coverage_wald_q']",
+  "note": ""
+ },
+ {
+  "where": "main.tex:493",
+  "text": "0.95",
+  "value": 0.95,
+  "tol": 0.0050005,
+  "kind": "value",
+  "src": "F:identifiability_ci_nitrif.json|J['vG b=200 eta=0.05']['known']['coverage_wald_dk']",
+  "note": ""
+ },
+ {
+  "where": "main.tex:493",
+  "text": "0.72",
+  "value": 0.72,
+  "tol": 0.01,
+  "kind": "value",
+  "src": "F:identifiability_ci_nitrif.json|J['vG b=200 eta=0.05']['known']['median_len_wald_q_log']",
+  "note": "two decimals; varies by up to 0.002 between BLAS kernels"
+ },
+ {
+  "where": "main.tex:493",
+  "text": "0.01",
+  "value": 0.01,
+  "tol": 0.0050005,
+  "kind": "value",
+  "src": "F:identifiability_ci_nitrif.json|J['vG b=200 eta=0.05']['known']['median_len_prof_log'][0]",
+  "note": ""
+ },
+ {
+  "where": "main.tex:493",
+  "text": "0.75",
+  "value": 0.75,
+  "tol": 0.0050005,
+  "kind": "value",
+  "src": "F:identifiability_ci_nitrif.json|J['vG b=200 eta=0.05']['known']['median_len_prof_log'][2]",
+  "note": ""
+ },
+ {
+  "where": "main.tex:494",
+  "text": "0.95",
+  "value": 0.95,
+  "tol": 0.0050005,
+  "kind": "value",
+  "src": "F:identifiability_ci_disp.json|J['disp b=50 eta=0.01']['unknown']['coverage_wald_q']",
+  "note": ""
+ },
+ {
+  "where": "main.tex:494",
+  "text": "0.95",
+  "value": 0.95,
+  "tol": 0.0050005,
+  "kind": "value",
+  "src": "F:identifiability_ci_disp.json|J['disp b=50 eta=0.01']['unknown']['coverage_wald_dk']",
+  "note": ""
+ },
+ {
+  "where": "main.tex:494",
+  "text": "1.80",
+  "value": 1.8,
+  "tol": 0.01,
+  "kind": "value",
+  "src": "F:identifiability_ci_disp.json|J['disp b=50 eta=0.01']['unknown']['median_len_wald_q_log']",
+  "note": "two decimals; varies by up to 0.002 between BLAS kernels"
+ },
+ {
+  "where": "main.tex:494",
+  "text": "5",
+  "value": 5.0,
+  "tol": 0.5,
+  "kind": "value",
+  "src": "F:identifiability_ci_disp.json|J['disp b=50 eta=0.01']['unknown']['median_len_prof_log'][0]",
+  "note": "whole log units"
+ },
+ {
+  "where": "main.tex:494",
+  "text": "7",
+  "value": 7.0,
+  "tol": 0.5,
+  "kind": "value",
+  "src": "F:identifiability_ci_disp.json|J['disp b=50 eta=0.01']['unknown']['median_len_prof_log'][2]",
+  "note": "whole log units"
+ },
+ {
+  "where": "main.tex:495",
+  "text": "0.92",
+  "value": 0.92,
+  "tol": 0.0050005,
+  "kind": "value",
+  "src": "F:identifiability_ci_disp.json|J['disp b=50 eta=0.01']['known']['coverage_wald_q']",
+  "note": ""
+ },
+ {
+  "where": "main.tex:495",
+  "text": "0.94",
+  "value": 0.94,
+  "tol": 0.0050005,
+  "kind": "value",
+  "src": "F:identifiability_ci_disp.json|J['disp b=50 eta=0.01']['known']['coverage_wald_dk']",
+  "note": ""
+ },
+ {
+  "where": "main.tex:495",
+  "text": "0.30",
+  "value": 0.3,
+  "tol": 0.01,
+  "kind": "value",
+  "src": "F:identifiability_ci_disp.json|J['disp b=50 eta=0.01']['known']['median_len_wald_q_log']",
+  "note": "two decimals; varies by up to 0.002 between BLAS kernels"
+ },
+ {
+  "where": "main.tex:495",
+  "text": "0.01",
+  "value": 0.01,
+  "tol": 0.0050005,
+  "kind": "value",
+  "src": "F:identifiability_ci_disp.json|J['disp b=50 eta=0.01']['known']['median_len_prof_log'][0]",
+  "note": ""
+ },
+ {
+  "where": "main.tex:495",
+  "text": "0.30",
+  "value": 0.3,
+  "tol": 0.0050005,
+  "kind": "value",
+  "src": "F:identifiability_ci_disp.json|J['disp b=50 eta=0.01']['known']['median_len_prof_log'][2]",
+  "note": ""
+ },
+ {
+  "where": "main.tex:496",
+  "text": "0.96",
+  "value": 0.96,
+  "tol": 0.0050005,
+  "kind": "value",
+  "src": "F:identifiability_ci_disp.json|J['disp b=200 eta=0.01']['unknown']['coverage_wald_q']",
+  "note": ""
+ },
+ {
+  "where": "main.tex:496",
+  "text": "0.97",
+  "value": 0.97,
+  "tol": 0.0050005,
+  "kind": "value",
+  "src": "F:identifiability_ci_disp.json|J['disp b=200 eta=0.01']['unknown']['coverage_wald_dk']",
+  "note": ""
+ },
+ {
+  "where": "main.tex:496",
+  "text": "0.30",
+  "value": 0.3,
+  "tol": 0.01,
+  "kind": "value",
+  "src": "F:identifiability_ci_disp.json|J['disp b=200 eta=0.01']['unknown']['median_len_wald_q_log']",
+  "note": "two decimals; varies by up to 0.002 between BLAS kernels"
+ },
+ {
+  "where": "main.tex:496",
+  "text": "10",
+  "value": 10.0,
+  "tol": 0.5,
+  "kind": "value",
+  "src": "F:identifiability_ci_disp.json|J['disp b=200 eta=0.01']['unknown']['median_len_prof_log'][0]",
+  "note": "whole log units"
+ },
+ {
+  "where": "main.tex:496",
+  "text": "16",
+  "value": 16.0,
+  "tol": 0.5,
+  "kind": "value",
+  "src": "F:identifiability_ci_disp.json|J['disp b=200 eta=0.01']['unknown']['median_len_prof_log'][2]",
+  "note": "whole log units"
+ },
+ {
+  "where": "main.tex:497",
+  "text": "0.95",
+  "value": 0.95,
+  "tol": 0.0050005,
+  "kind": "value",
+  "src": "F:identifiability_ci_disp.json|J['disp b=200 eta=0.01']['known']['coverage_wald_q']",
+  "note": ""
+ },
+ {
+  "where": "main.tex:497",
+  "text": "0.94",
+  "value": 0.94,
+  "tol": 0.0050005,
+  "kind": "value",
+  "src": "F:identifiability_ci_disp.json|J['disp b=200 eta=0.01']['known']['coverage_wald_dk']",
+  "note": ""
+ },
+ {
+  "where": "main.tex:497",
+  "text": "0.25",
+  "value": 0.25,
+  "tol": 0.01,
+  "kind": "value",
+  "src": "F:identifiability_ci_disp.json|J['disp b=200 eta=0.01']['known']['median_len_wald_q_log']",
+  "note": "two decimals; varies by up to 0.002 between BLAS kernels"
+ },
+ {
+  "where": "main.tex:497",
+  "text": "0.00",
+  "value": 0.0,
+  "tol": 0.0050005,
+  "kind": "value",
+  "src": "F:identifiability_ci_disp.json|J['disp b=200 eta=0.01']['known']['median_len_prof_log'][0]",
+  "note": ""
+ },
+ {
+  "where": "main.tex:497",
+  "text": "0.25",
+  "value": 0.25,
+  "tol": 0.0050005,
+  "kind": "value",
+  "src": "F:identifiability_ci_disp.json|J['disp b=200 eta=0.01']['known']['median_len_prof_log'][2]",
+  "note": ""
+ },
+ {
+  "where": "main.tex:502",
+  "text": "0.93",
+  "value": 0.93,
+  "tol": 0.0050005,
+  "kind": "value",
+  "src": "F:identifiability_ci_nitrif.json+identifiability_ci_disp.json|mn(min(v['unknown']['coverage_wald_q'], v['unknown']['coverage_wald_dk']) for v in J.values())",
+  "note": ""
+ },
+ {
+  "where": "main.tex:502",
+  "text": "0.99",
+  "value": 0.99,
+  "tol": 0.0050005,
+  "kind": "value",
+  "src": "F:identifiability_ci_nitrif.json+identifiability_ci_disp.json|mx(max(v['unknown']['coverage_wald_q'], v['unknown']['coverage_wald_dk']) for v in J.values())",
+  "note": ""
+ },
+ {
+  "where": "main.tex:502",
+  "text": "0.15",
+  "value": 0.15,
+  "tol": 0.0050005,
+  "kind": "value",
+  "src": "F:identifiability_ci_nitrif.json|J['vG b=200 eta=0.01']['unknown']['median_len_wald_q_log']",
+  "note": ""
+ },
+ {
+  "where": "main.tex:502",
+  "text": "0.14",
+  "value": 0.14,
+  "tol": 0.0050005,
+  "kind": "value",
+  "src": "F:identifiability_ci_nitrif.json|J['vG b=200 eta=0.01']['known']['median_len_wald_q_log']",
+  "note": ""
+ },
+ {
+  "where": "main.tex:502",
+  "text": "5",
+  "value": 5.0,
+  "tol": 0.50005,
+  "kind": "value",
+  "src": "F:identifiability_ci_nitrif.json+identifiability_ci_disp.json|mn(v['unknown']['median_len_prof_log'][i] for v in J.values() for i in (0, 2))",
+  "note": ""
+ },
+ {
+  "where": "main.tex:502",
+  "text": "16",
+  "value": 16.0,
+  "tol": 0.50005,
+  "kind": "value",
+  "src": "F:identifiability_ci_nitrif.json+identifiability_ci_disp.json|mx(v['unknown']['median_len_prof_log'][i] for v in J.values() for i in (0, 2))",
+  "note": ""
+ },
+ {
+  "where": "main.tex:502",
+  "text": "13",
+  "value": 13.0,
+  "tol": 0.50005,
+  "kind": "value",
+  "src": "F:identifiability_ci_disp.json|float(np.exp(J['disp b=50 eta=0.01']['unknown']['median_len_prof_log'][0]/2))",
+  "note": "\"about a factor 13 on either side\""
+ },
+ {
+  "where": "main.tex:502",
+  "text": "0.22",
+  "value": 0.22,
+  "tol": 0.0101,
+  "kind": "value",
+  "src": "F:identifiability_ci_nitrif_allfreq.json+identifiability_ci_disp_allfreq.json|mn(v['unknown']['coverage_wald_q'] for k, v in J.items() if 'eta=0.01' in k)",
+  "note": "1 % noise cases; 0.22 with the SkylakeX kernel, 0.23 with the Haswell kernel"
+ },
+ {
+  "where": "main.tex:502",
+  "text": "0.69",
+  "value": 0.69,
+  "tol": 0.0050005,
+  "kind": "value",
+  "src": "F:identifiability_ci_nitrif_allfreq.json+identifiability_ci_disp_allfreq.json|mx(v['unknown']['coverage_wald_q'] for k, v in J.items() if 'eta=0.01' in k)",
+  "note": ""
+ },
+ {
+  "where": "main.tex:502",
+  "text": "0.85",
+  "value": 0.85,
+  "tol": 0.0050005,
+  "kind": "value",
+  "src": "F:identifiability_ci_nitrif.json+identifiability_ci_disp.json|mn(c for v in J.values() for c in v['known']['coverage_wald'] + v['known']['coverage_prof'])",
+  "note": "\"coverage 0.85--0.98\" (known input; Wald and profile)"
+ },
+ {
+  "where": "main.tex:502",
+  "text": "1.00",
+  "value": 1.0,
+  "tol": 0.0050005,
+  "kind": "value",
+  "src": "F:identifiability_ci_nitrif.json+identifiability_ci_disp.json|mx(c for v in J.values() for c in v['known']['coverage_wald'] + v['known']['coverage_prof'])",
+  "note": ""
+ },
+ {
+  "where": "main.tex:505",
+  "text": "2.59",
+  "value": 2.59,
+  "tol": 0.0050005,
+  "kind": "value",
+  "src": "Q:fig4a_ep_d0.01",
+  "note": ""
+ },
+ {
+  "where": "main.tex:505",
+  "text": "3.71",
+  "value": 3.71,
+  "tol": 0.0050005,
+  "kind": "value",
+  "src": "Q:fig4a_ep_d0.001",
+  "note": ""
+ },
+ {
+  "where": "main.tex:505",
+  "text": "6.04",
+  "value": 6.04,
+  "tol": 0.0050005,
+  "kind": "value",
+  "src": "Q:fig4a_ep_d0.0001",
+  "note": ""
+ },
+ {
+  "where": "main.tex:505",
+  "text": "0.86",
+  "value": 0.86,
+  "tol": 0.0050005,
+  "kind": "value",
+  "src": "Q:fig4a_e0_d0.01",
+  "note": ""
+ },
+ {
+  "where": "main.tex:505",
+  "text": "0.79",
+  "value": 0.79,
+  "tol": 0.0050005,
+  "kind": "value",
+  "src": "Q:fig4a_e0_d0.001",
+  "note": ""
+ },
+ {
+  "where": "main.tex:505",
+  "text": "0.73",
+  "value": 0.73,
+  "tol": 0.0050005,
+  "kind": "value",
+  "src": "Q:fig4a_e0_d0.0001",
+  "note": ""
+ },
+ {
+  "where": "main.tex:505",
+  "text": "1.62",
+  "value": 1.62,
+  "tol": 0.0050005,
+  "kind": "value",
+  "src": "Q:fig4a_em_d0.01",
+  "note": ""
+ },
+ {
+  "where": "main.tex:505",
+  "text": "1.5",
+  "value": 1.5,
+  "tol": 0.050005,
+  "kind": "value",
+  "src": "Q:MA_eta_parent_pct_b20",
+  "note": ""
+ },
+ {
+  "where": "main.tex:505",
+  "text": "1.05",
+  "value": 1.05,
+  "tol": 0.0050005,
+  "kind": "value",
+  "src": "E:E6.json|J['nitrif_nu0.8_b20'][0]['R+30%']",
+  "note": ""
+ },
+ {
+  "where": "main.tex:505",
+  "text": "1.58",
+  "value": 1.58,
+  "tol": 0.0050005,
+  "kind": "value",
+  "src": "Q:fig4a_em_kRk_d0.01",
+  "note": ""
+ },
+ {
+  "where": "main.tex:505",
+  "text": "1.57",
+  "value": 1.57,
+  "tol": 0.0050005,
+  "kind": "value",
+  "src": "Q:fig4a_em_kRk_d0.0001",
+  "note": ""
+ },
+ {
+  "where": "main.tex:505",
+  "text": "1.57",
+  "value": 1.57,
+  "tol": 0.0050005,
+  "kind": "value",
+  "src": "Q:fig4a_em_kRk_d1e-08",
+  "note": ""
+ },
+ {
+  "where": "main.tex:505",
+  "text": "2.63",
+  "value": 2.63,
+  "tol": 0.0050005,
+  "kind": "value",
+  "src": "Q:fig4a_ep_kRk_d0.01",
+  "note": ""
+ },
+ {
+  "where": "main.tex:505",
+  "text": "6.25",
+  "value": 6.25,
+  "tol": 0.0050005,
+  "kind": "value",
+  "src": "Q:fig4a_ep_kRk_d0.0001",
+  "note": ""
+ },
+ {
+  "where": "main.tex:505",
+  "text": "57.7",
+  "value": 57.7,
+  "tol": 0.050005,
+  "kind": "value",
+  "src": "Q:fig4a_ep_kRk_d1e-08",
+  "note": ""
+ },
+ {
+  "where": "main.tex:505",
+  "text": "1.62",
+  "value": 1.62,
+  "tol": 0.0050005,
+  "kind": "value",
+  "src": "Q:fig4a_em_d0.01",
+  "note": ""
+ },
+ {
+  "where": "main.tex:505",
+  "text": "1.61",
+  "value": 1.61,
+  "tol": 0.0050005,
+  "kind": "value",
+  "src": "Q:fig4a_em_d0.0001",
+  "note": ""
+ },
+ {
+  "where": "main.tex:505",
+  "text": "1.61",
+  "value": 1.61,
+  "tol": 0.0050005,
+  "kind": "value",
+  "src": "Q:fig4a_em_d1e-08",
+  "note": ""
+ },
+ {
+  "where": "main.tex:505",
+  "text": "2.59",
+  "value": 2.59,
+  "tol": 0.0050005,
+  "kind": "value",
+  "src": "Q:fig4a_ep_d0.01",
+  "note": ""
+ },
+ {
+  "where": "main.tex:505",
+  "text": "6.04",
+  "value": 6.04,
+  "tol": 0.0050005,
+  "kind": "value",
+  "src": "Q:fig4a_ep_d0.0001",
+  "note": ""
+ },
+ {
+  "where": "main.tex:505",
+  "text": "55.7",
+  "value": 55.7,
+  "tol": 0.050005,
+  "kind": "value",
+  "src": "Q:fig4a_ep_d1e-08",
+  "note": ""
+ },
+ {
+  "where": "main.tex:505",
+  "text": "4",
+  "value": 4.0,
+  "tol": 0.0,
+  "kind": "upper",
+  "src": "Q:propK_max_change_pct",
+  "note": "upper bound \"change by at most 4 %\""
+ },
+ {
+  "where": "main.tex:507",
+  "text": "1.73",
+  "value": 1.73,
+  "tol": 0.0050005,
+  "kind": "value",
+  "src": "Q:fig4b_Da3_kap+30_d0.0001_ratio",
+  "note": ""
+ },
+ {
+  "where": "main.tex:507",
+  "text": "2.39",
+  "value": 2.39,
+  "tol": 0.0050005,
+  "kind": "value",
+  "src": "Q:fig4b_Da3_kap+30_d1e-08_ratio",
+  "note": ""
+ },
+ {
+  "where": "main.tex:507",
+  "text": "1.04",
+  "value": 1.04,
+  "tol": 0.0050005,
+  "kind": "value",
+  "src": "Q:fig4b_Da2_kap+30_d0.0001_ratio",
+  "note": ""
+ },
+ {
+  "where": "main.tex:507",
+  "text": "1.42",
+  "value": 1.42,
+  "tol": 0.0050005,
+  "kind": "value",
+  "src": "Q:fig4b_Da2_kap+30_d1e-08_ratio",
+  "note": ""
+ },
+ {
+  "where": "main.tex:507",
+  "text": "0.1",
+  "value": 0.1,
+  "tol": 0.05,
+  "kind": "upper",
+  "src": "Q:fig4b_Da1_max_effect_pct",
+  "note": "upper bound \"at most 0.1 %\""
+ },
+ {
+  "where": "main.tex:507",
+  "text": "1",
+  "value": 1.0,
+  "tol": 0.5,
+  "kind": "value",
+  "src": "Q:dirichlet_vs_flux_parent_max_change_pct",
+  "note": "\"about 1 %\""
+ },
+ {
+  "where": "main.tex:507",
+  "text": "5",
+  "value": 5.0,
+  "tol": 0.5,
+  "kind": "value",
+  "src": "F:misspecification.json|mn(J[k]['B_inf'] for k in ('(a) R1(layer1)+30%, daughter channel', '(a) R1(layer2)+30%, daughter channel'))",
+  "note": "\"5--14E\""
+ },
+ {
+  "where": "main.tex:507",
+  "text": "14",
+  "value": 14.0,
+  "tol": 0.5,
+  "kind": "value",
+  "src": "F:misspecification.json|mx(J[k]['B_inf'] for k in ('(a) R1(layer1)+30%, daughter channel', '(a) R1(layer2)+30%, daughter channel'))",
+  "note": ""
+ },
+ {
+  "where": "main.tex:507",
+  "text": "0.485",
+  "value": 0.485,
+  "tol": 0.00050005,
+  "kind": "value",
+  "src": "E:E6.json|[r['e_mis'] for r in J['daughter_nitrif_nu1_b10'] if r['pert'] == 'kap2+30%' and r['delta'] == 1e-8][0]",
+  "note": ""
+ },
+ {
+  "where": "main.tex:507",
+  "text": "0.262",
+  "value": 0.262,
+  "tol": 0.00050005,
+  "kind": "value",
+  "src": "E:E6.json|[r['e_opt'] for r in J['daughter_nitrif_nu1_b10'] if r['pert'] == 'kap2+30%' and r['delta'] == 1e-8][0]",
+  "note": ""
+ },
+ {
+  "where": "main.tex:507",
+  "text": "3.25",
+  "value": 3.25,
+  "tol": 0.0050005,
+  "kind": "value",
+  "src": "E:E6.json|[r['e_mis'] for r in J['daughter_nitrif_nu1_b10'] if r['pert'] == 'R2-30%' and r['delta'] == 1e-8][0]",
+  "note": ""
+ },
+ {
+  "where": "main.tex:507",
+  "text": "5.05",
+  "value": 5.05,
+  "tol": 0.0050005,
+  "kind": "value",
+  "src": "E:E6.json|[r['e_mis'] for r in J['daughter_nitrif_nu1_b10'] if r['pert'] == 'R1+30%' and r['delta'] == 1e-8][0]",
+  "note": ""
+ },
+ {
+  "where": "main.tex:507",
+  "text": "72",
+  "value": 72.0,
+  "tol": 0.5,
+  "kind": "value",
+  "src": "F:kd_coupling_outlet.json|100*mx(J['kd_coupling'][k.replace('R only (kappa fixed)', 'R and kappa=R k')]['Binf']/J['kd_coupling'][k]['Binf']-1 for k in J['kd_coupling'] if 'daughter' in k and 'kappa fixed' in k)",
+  "note": "largest change of the daughter B_inf when kappa = R k"
+ },
+ {
+  "where": "main.tex:507",
+  "text": "-30",
+  "value": -30.0,
+  "tol": 0.5,
+  "kind": "value",
+  "src": "F:kd_coupling_outlet.json|100*mn(J['kd_coupling'][k.replace('R only (kappa fixed)', 'R and kappa=R k')]['Binf']/J['kd_coupling'][k]['Binf']-1 for k in J['kd_coupling'] if 'daughter' in k and 'kappa fixed' in k)",
+  "note": "smallest change"
+ },
+ {
+  "where": "main.tex:507",
+  "text": "1.12",
+  "value": 1.12,
+  "tol": 0.0050005,
+  "kind": "value",
+  "src": "F:kd_coupling_outlet.json|J['kd_coupling']['b=20 daughter R1x0.7 R only (kappa fixed)']['Binf']",
+  "note": ""
+ },
+ {
+  "where": "main.tex:507",
+  "text": "1.92",
+  "value": 1.92,
+  "tol": 0.0050005,
+  "kind": "value",
+  "src": "F:kd_coupling_outlet.json|J['kd_coupling']['b=20 daughter R1x0.7 R and kappa=R k']['Binf']",
+  "note": ""
+ },
+ {
+  "where": "main.tex:509",
+  "text": "1.8",
+  "value": 1.8,
+  "tol": 0.050005,
+  "kind": "value",
+  "src": "F:misspecification.json|J['(a) R1(layer1)+30%, parent channel']['e_tilde'][0]",
+  "note": ""
+ },
+ {
+  "where": "main.tex:509",
+  "text": "11.9",
+  "value": 11.9,
+  "tol": 0.050005,
+  "kind": "value",
+  "src": "F:misspecification.json|J['(a) R1(layer1)+30%, parent channel']['e_tilde'][3]",
+  "note": ""
+ },
+ {
+  "where": "main.tex:509",
+  "text": "1.4",
+  "value": 1.4,
+  "tol": 0.050005,
+  "kind": "value",
+  "src": "F:misspecification.json|J['(a) R1(layer2)+30%, parent channel']['e_tilde'][0]",
+  "note": ""
+ },
+ {
+  "where": "main.tex:509",
+  "text": "6.1",
+  "value": 6.1,
+  "tol": 0.050005,
+  "kind": "value",
+  "src": "F:misspecification.json|J['(a) R1(layer2)+30%, parent channel']['e_tilde'][3]",
+  "note": ""
+ },
+ {
+  "where": "main.tex:509",
+  "text": "1.40",
+  "value": 1.4,
+  "tol": 0.0050005,
+  "kind": "value",
+  "src": "F:misspecification.json|J['(a) R1(layer1)-30%, parent channel']['B_inf']",
+  "note": ""
+ },
+ {
+  "where": "main.tex:509",
+  "text": "1.34",
+  "value": 1.34,
+  "tol": 0.0050005,
+  "kind": "value",
+  "src": "F:misspecification.json|J['(a) R1(layer2)-30%, parent channel']['B_inf']",
+  "note": ""
+ },
+ {
+  "where": "main.tex:509",
+  "text": "1.26",
+  "value": 1.26,
+  "tol": 0.0050005,
+  "kind": "value",
+  "src": "F:misspecification.json|J['(e) D+30%, parent, nu=0.8, b=20']['B_inf']",
+  "note": ""
+ },
+ {
+  "where": "main.tex:509",
+  "text": "0.422",
+  "value": 0.422,
+  "tol": 0.00050005,
+  "kind": "value",
+  "src": "F:misspecification.json|J['(d1) vG NH4->NO2->NO3, R=(2,1,1), b=20, species-3 channel']['e_tilde'][3]",
+  "note": ""
+ },
+ {
+  "where": "main.tex:509",
+  "text": "0.397",
+  "value": 0.397,
+  "tol": 0.00050005,
+  "kind": "value",
+  "src": "F:misspecification.json|J['(d1) vG NH4->NO2->NO3, R=(2,1,1), b=20, species-3 channel']['e_opt'][3]",
+  "note": ""
+ },
+ {
+  "where": "main.tex:509",
+  "text": "8.61",
+  "value": 8.61,
+  "tol": 0.0050005,
+  "kind": "value",
+  "src": "F:misspecification.json|J['(d2) mobile intermediate R=(3,1,2), b=20, species-3 channel']['e_tilde'][3]",
+  "note": ""
+ },
+ {
+  "where": "main.tex:509",
+  "text": "0.005",
+  "value": 0.005,
+  "tol": 0.00050005,
+  "kind": "upper",
+  "src": "F:misspecification.json|mx(abs(a-b) for k, v in J.items() if 'interface' in k for a, b in zip(v['e_tilde'], v['e_opt']))",
+  "note": "upper bound \"at most 0.005\""
+ },
+ {
+  "where": "main.tex:518",
+  "text": "12.5",
+  "value": 12.5,
+  "tol": 0.0,
+  "kind": "value",
+  "src": "F:semi_synthetic.json|J['huang_fit']['per_depth_ADE'][-1]['x']/100 + 0.5",
+  "note": "column length (data)"
+ },
+ {
+  "where": "main.tex:518",
+  "text": "12",
+  "value": 12.0,
+  "tol": 0.0,
+  "kind": "value",
+  "src": "F:semi_synthetic.json|len(J['huang_fit']['per_depth_ADE'])",
+  "note": ""
+ },
+ {
+  "where": "main.tex:518",
+  "text": "0.576",
+  "value": 0.576,
+  "tol": 0.00050005,
+  "kind": "value",
+  "src": "F:semi_synthetic.json|J['huang_fit']['ADE nu=1']['v']",
+  "note": ""
+ },
+ {
+  "where": "main.tex:518",
+  "text": "1.233",
+  "value": 1.233,
+  "tol": 0.00050005,
+  "kind": "value",
+  "src": "F:semi_synthetic.json|J['huang_fit']['ADE nu=1']['D']",
+  "note": ""
+ },
+ {
+  "where": "main.tex:518",
+  "text": "0.116",
+  "value": 0.116,
+  "tol": 0.00050005,
+  "kind": "value",
+  "src": "F:semi_synthetic.json|J['huang_fit']['ADE nu=1']['rmse']",
+  "note": ""
+ },
+ {
+  "where": "main.tex:518",
+  "text": "0.655",
+  "value": 0.655,
+  "tol": 0.00050005,
+  "kind": "value",
+  "src": "F:semi_synthetic.json|J['huang_fit']['fractional nu']['v']",
+  "note": ""
+ },
+ {
+  "where": "main.tex:518",
+  "text": "0.0737",
+  "value": 0.0737,
+  "tol": 5.0005e-05,
+  "kind": "value",
+  "src": "F:semi_synthetic.json|J['huang_fit']['fractional nu']['D']",
+  "note": ""
+ },
+ {
+  "where": "main.tex:518",
+  "text": "0.976",
+  "value": 0.976,
+  "tol": 0.00050005,
+  "kind": "value",
+  "src": "F:semi_synthetic.json|J['huang_fit']['fractional nu']['nu']",
+  "note": ""
+ },
+ {
+  "where": "main.tex:518",
+  "text": "0.086",
+  "value": 0.086,
+  "tol": 0.00050005,
+  "kind": "value",
+  "src": "F:semi_synthetic.json|J['huang_fit']['fractional nu']['rmse']",
+  "note": ""
+ },
+ {
+  "where": "main.tex:518",
+  "text": "234",
+  "value": 234.0,
+  "tol": 0.50005,
+  "kind": "value",
+  "src": "F:semi_synthetic.json|J['huang_fit']['ADE nu=1']['aic']-J['huang_fit']['fractional nu']['aic']",
+  "note": ""
+ },
+ {
+  "where": "main.tex:518",
+  "text": "0.09",
+  "value": 0.09,
+  "tol": 0.0050005,
+  "kind": "value",
+  "src": "F:semi_synthetic.json|J['huang_fit']['per_depth_ADE'][0]['alpha_L']",
+  "note": ""
+ },
+ {
+  "where": "main.tex:518",
+  "text": "4.9",
+  "value": 4.9,
+  "tol": 0.050005,
+  "kind": "value",
+  "src": "F:semi_synthetic.json|J['huang_fit']['per_depth_ADE'][-1]['alpha_L']",
+  "note": ""
+ },
+ {
+  "where": "main.tex:518",
+  "text": "0.10",
+  "value": 0.1,
+  "tol": 0.0050005,
+  "kind": "value",
+  "src": "F:semi_synthetic.json|J['b=400']['Da1']",
+  "note": ""
+ },
+ {
+  "where": "main.tex:518",
+  "text": "0.25",
+  "value": 0.25,
+  "tol": 0.0050005,
+  "kind": "value",
+  "src": "F:semi_synthetic.json|J['b=1000']['Da1']",
+  "note": ""
+ },
+ {
+  "where": "main.tex:518",
+  "text": "0.40",
+  "value": 0.4,
+  "tol": 0.0050005,
+  "kind": "value",
+  "src": "F:semi_synthetic.json|J['b=400']['parent']['relL2_median']",
+  "note": ""
+ },
+ {
+  "where": "main.tex:518",
+  "text": "0.66",
+  "value": 0.66,
+  "tol": 0.0050005,
+  "kind": "value",
+  "src": "F:semi_synthetic.json|J['b=1000']['parent']['relL2_median']",
+  "note": ""
+ },
+ {
+  "where": "main.tex:518",
+  "text": "0.94",
+  "value": 0.94,
+  "tol": 0.0050005,
+  "kind": "value",
+  "src": "F:semi_synthetic.json|J['b=400']['daughter']['relL2_median']",
+  "note": ""
+ },
+ {
+  "where": "main.tex:518",
+  "text": "0.95",
+  "value": 0.95,
+  "tol": 0.0050005,
+  "kind": "value",
+  "src": "F:semi_synthetic.json|J['b=1000']['daughter']['relL2_median']",
+  "note": ""
+ },
+ {
+  "where": "main.tex:518",
+  "text": "0",
+  "value": 0.0,
+  "tol": 0.0005,
+  "kind": "value",
+  "src": "F:semi_synthetic.json|mx(abs(J[b]['both']['relL2_median']-J[b]['parent']['relL2_median']) for b in ('b=400', 'b=1000'))",
+  "note": "both = parent to three digits"
+ },
+ {
+  "where": "main.tex:518",
+  "text": "1.000",
+  "value": 1.0,
+  "tol": 0.00050005,
+  "kind": "value",
+  "src": "F:semi_synthetic.json|mn(J[b][c]['det_band_coverage_mean'] for b in ('b=400', 'b=1000') for c in ('parent', 'daughter'))",
+  "note": ""
+ },
+ {
+  "where": "main.tex:518",
+  "text": "1.07",
+  "value": 1.07,
+  "tol": 0.0050005,
+  "kind": "value",
+  "src": "F:semi_synthetic.json|mn(J[b][c]['point_halfwidth'] for b in ('b=400', 'b=1000') for c in ('parent', 'daughter'))",
+  "note": ""
+ },
+ {
+  "where": "main.tex:518",
+  "text": "1.89",
+  "value": 1.89,
+  "tol": 0.0050005,
+  "kind": "value",
+  "src": "F:semi_synthetic.json|mx(J[b][c]['point_halfwidth'] for b in ('b=400', 'b=1000') for c in ('parent', 'daughter'))",
+  "note": ""
+ },
+ {
+  "where": "main.tex:518",
+  "text": "0.951",
+  "value": 0.951,
+  "tol": 0.00050005,
+  "kind": "value",
+  "src": "F:semi_synthetic.json|mn(J[b][c]['gp_cov_pointwise'] for b in ('b=400', 'b=1000') for c in ('parent', 'daughter'))",
+  "note": ""
+ },
+ {
+  "where": "main.tex:518",
+  "text": "0.981",
+  "value": 0.981,
+  "tol": 0.00050005,
+  "kind": "value",
+  "src": "F:semi_synthetic.json|mx(J[b][c]['gp_cov_pointwise'] for b in ('b=400', 'b=1000') for c in ('parent', 'daughter'))",
+  "note": ""
+ },
+ {
+  "where": "main.tex:518",
+  "text": "0",
+  "value": 0.0,
+  "tol": 0.0,
+  "kind": "value",
+  "src": "F:semi_synthetic.json|mx(J[b][c]['gp_cov_simultaneous'] for b in ('b=400', 'b=1000') for c in ('parent', 'daughter'))",
+  "note": ""
+ },
+ {
+  "where": "main.tex:521",
+  "text": "0.978",
+  "value": 0.978,
+  "tol": 0.00050005,
+  "kind": "value",
+  "src": "E:E6.json|J['nitrif_nu0.8_b20'][0]['e_opt']",
+  "note": ""
+ },
+ {
+  "where": "main.tex:521",
+  "text": "0.905",
+  "value": 0.905,
+  "tol": 0.00050005,
+  "kind": "value",
+  "src": "E:E6.json|J['nitrif_nu0.8_b20'][1]['e_opt']",
+  "note": ""
+ },
+ {
+  "where": "main.tex:521",
+  "text": "0.801",
+  "value": 0.801,
+  "tol": 0.00050005,
+  "kind": "value",
+  "src": "E:E6.json|J['nitrif_nu0.8_b20'][2]['e_opt']",
+  "note": ""
+ },
+ {
+  "where": "main.tex:521",
+  "text": "0.691",
+  "value": 0.691,
+  "tol": 0.00050005,
+  "kind": "value",
+  "src": "E:E6.json|J['nitrif_nu0.8_b20'][3]['e_opt']",
+  "note": ""
+ },
+ {
+  "where": "main.tex:521",
+  "text": "1.05",
+  "value": 1.05,
+  "tol": 0.0050005,
+  "kind": "value",
+  "src": "E:E6.json|J['nitrif_nu0.8_b20'][0]['R+30%']",
+  "note": ""
+ },
+ {
+  "where": "main.tex:521",
+  "text": "4.78",
+  "value": 4.78,
+  "tol": 0.0050005,
+  "kind": "value",
+  "src": "E:E6.json|J['nitrif_nu0.8_b20'][1]['R+30%']",
+  "note": ""
+ },
+ {
+  "where": "main.tex:521",
+  "text": "12.55",
+  "value": 12.55,
+  "tol": 0.0050005,
+  "kind": "value",
+  "src": "E:E6.json|J['nitrif_nu0.8_b20'][2]['R+30%']",
+  "note": ""
+ },
+ {
+  "where": "main.tex:521",
+  "text": "32.3",
+  "value": 32.3,
+  "tol": 0.050005,
+  "kind": "value",
+  "src": "E:E6.json|J['nitrif_nu0.8_b20'][3]['R+30%']",
+  "note": ""
+ },
+ {
+  "where": "main.tex:521",
+  "text": "1.24",
+  "value": 1.24,
+  "tol": 0.0050005,
+  "kind": "value",
+  "src": "E:E6.json|mn(r['R-30%'] for r in J['nitrif_nu0.8_b20'])",
+  "note": ""
+ },
+ {
+  "where": "main.tex:521",
+  "text": "1.25",
+  "value": 1.25,
+  "tol": 0.0050005,
+  "kind": "value",
+  "src": "E:E6.json|mx(r['R-30%'] for r in J['nitrif_nu0.8_b20'])",
+  "note": ""
+ },
+ {
+  "where": "main.tex:521",
+  "text": "1.244",
+  "value": 1.244,
+  "tol": 0.00050005,
+  "kind": "value",
+  "src": "E:E6.json|J['nitrif_nu0.8_b20'][0]['R-30%_Binf']",
+  "note": ""
+ },
+ {
+  "where": "main.tex:521",
+  "text": "0",
+  "value": 0.0,
+  "tol": 1e-09,
+  "kind": "value",
+  "src": "F:misspecification.json|mx(abs(round(a, 3)-round(b, 3)) for k, v in J.items() if k.startswith('(b)') and k.endswith('parent') for a, b in zip(v['e_tilde'], v['e_opt']))",
+  "note": "parent channel: tempered vs additive agree to three digits"
+ },
+ {
+  "where": "main.tex:521",
+  "text": "0.30",
+  "value": 0.3,
+  "tol": 0.0050005,
+  "kind": "value",
+  "src": "F:misspecification.json|mn(v['B_inf'] for k, v in J.items() if k.startswith('(b)'))",
+  "note": ""
+ },
+ {
+  "where": "main.tex:521",
+  "text": "0.47",
+  "value": 0.47,
+  "tol": 0.0050005,
+  "kind": "value",
+  "src": "F:misspecification.json|mx(v['B_inf'] for k, v in J.items() if k.startswith('(b)'))",
+  "note": ""
+ },
+ {
+  "where": "main.tex:521",
+  "text": "0",
+  "value": 0.0,
+  "tol": 1e-10,
+  "kind": "value",
+  "src": "F:misspecification.json|J['(c) truth nu=(0.8,0.9), model nu=0.8: parent']['B_inf']",
+  "note": "parent unaffected"
+ },
+ {
+  "where": "main.tex:521",
+  "text": "7.3",
+  "value": 7.3,
+  "tol": 0.050005,
+  "kind": "value",
+  "src": "F:misspecification.json|J['(c) truth nu=(0.8,0.9), model nu=0.8: daughter']['B_inf']",
+  "note": ""
+ },
+ {
+  "where": "main.tex:521",
+  "text": "2.45",
+  "value": 2.45,
+  "tol": 0.0050005,
+  "kind": "value",
+  "src": "F:misspecification.json|J[\"(c') truth nu=(0.8,0.9), model nu=0.9: daughter\"]['B_inf']",
+  "note": ""
+ },
+ {
+  "where": "main.tex:538",
+  "text": "5.6",
+  "value": 5.6,
+  "tol": 0.05,
+  "kind": "value",
+  "src": "Q:v_over_D",
+  "note": ""
+ },
+ {
+  "where": "main.tex:538",
+  "text": "-2.1e-2",
+  "value": -0.021,
+  "tol": 0.00050005,
+  "kind": "value",
+  "src": "F:kd_coupling_outlet.json|J['outlet']['15.75']['shift']",
+  "note": ""
+ },
+ {
+  "where": "main.tex:538",
+  "text": "-1.6e-3",
+  "value": -0.0016,
+  "tol": 5.0005e-05,
+  "kind": "value",
+  "src": "F:kd_coupling_outlet.json|J['outlet']['16.26']['shift']",
+  "note": ""
+ },
+ {
+  "where": "main.tex:538",
+  "text": "4e-6",
+  "value": 4e-06,
+  "tol": 5.0005e-07,
+  "kind": "value",
+  "src": "F:kd_coupling_outlet.json|J['outlet']['17.26']['shift']",
+  "note": ""
+ },
+ {
+  "where": "main.tex:538",
+  "text": "0.49",
+  "value": 0.49,
+  "tol": 0.0050005,
+  "kind": "value",
+  "src": "F:kd_coupling_outlet.json|15.75-15.259145721162957",
+  "note": ""
+ },
+ {
+  "where": "main.tex:538",
+  "text": "1",
+  "value": 1.0,
+  "tol": 0.01,
+  "kind": "value",
+  "src": "F:kd_coupling_outlet.json|16.26-15.259145721162957",
+  "note": ""
+ },
+ {
+  "where": "main.tex:538",
+  "text": "2",
+  "value": 2.0,
+  "tol": 0.01,
+  "kind": "value",
+  "src": "F:kd_coupling_outlet.json|17.26-15.259145721162957",
+  "note": ""
+ },
+ {
+  "where": "main.tex:540",
+  "text": "5.8",
+  "value": 5.8,
+  "tol": 0.050005,
+  "kind": "value",
+  "src": "E:E4.json|J['atrazine_DEA_nu0.9']['roots'][0]['depths'][0]/100",
+  "note": "atrazine b1 about 5.8 m"
+ },
+ {
+  "where": "main.tex:542",
+  "text": "0.30",
+  "value": 0.3,
+  "tol": 0.0050005,
+  "kind": "value",
+  "src": "F:misspecification.json|mn(v['B_inf'] for k, v in J.items() if k.startswith('(b)'))",
+  "note": ""
+ },
+ {
+  "where": "main.tex:542",
+  "text": "0.47",
+  "value": 0.47,
+  "tol": 0.0050005,
+  "kind": "value",
+  "src": "F:misspecification.json|mx(v['B_inf'] for k, v in J.items() if k.startswith('(b)'))",
+  "note": ""
+ },
+ {
+  "where": "main.tex:544",
+  "text": "1.05",
+  "value": 1.05,
+  "tol": 0.0050005,
+  "kind": "value",
+  "src": "F:near_blind_band_local.json|mn(r['ratio'] for r in J['1.0'])",
+  "note": ""
+ },
+ {
+  "where": "main.tex:544",
+  "text": "1.2",
+  "value": 1.2,
+  "tol": 0.050005,
+  "kind": "value",
+  "src": "F:near_blind_band_local.json|mx(r['ratio'] for k in J for r in J[k])",
+  "note": "upper end over nu = 1 and 0.8"
+ },
+ {
+  "where": "main.tex:550",
+  "text": "15",
+  "value": 15.0,
+  "tol": 0.5,
+  "kind": "value",
+  "src": "Q:blindR_nu1_b1",
+  "note": "\"about 15 cm\""
+ },
+ {
+  "where": "main.tex:550",
+  "text": "16",
+  "value": 16.0,
+  "tol": 0.50005,
+  "kind": "value",
+  "src": "Q:MR_blind_eta0.01_excess_pct",
+  "note": ""
+ },
+ {
+  "where": "SM.tex:223",
+  "text": "1e-12",
+  "value": 1e-12,
+  "tol": 5e-13,
+  "kind": "upper",
+  "src": "E:E1.json|mx(max(abs(r['cvx_d']-r['lp_d']), abs(r['cvx_d']-r['pair_d']), abs(r['cvx_pd']-r['lp_pd'])) for r in J['solver_crosscheck'] if r['delta'] >= 1e-6)",
+  "note": "upper bound; the LP column is a HiGHS CROSS-CHECK only"
+ },
+ {
+  "where": "SM.tex:225",
+  "text": "0.534",
+  "value": 0.534,
+  "tol": 0.00050005,
+  "kind": "value",
+  "src": "Q:holder_x25_par_d1e-08_lo",
+  "note": "exponent at delta = 1e-8"
+ },
+ {
+  "where": "SM.tex:225",
+  "text": "0.518",
+  "value": 0.518,
+  "tol": 0.00050005,
+  "kind": "value",
+  "src": "Q:holder_x25_par_d1e-24_hi",
+  "note": ""
+ },
+ {
+  "where": "SM.tex:225",
+  "text": "0.932",
+  "value": 0.932,
+  "tol": 0.00050005,
+  "kind": "value",
+  "src": "Q:holder_x25_dau_d1e-08_lo",
+  "note": ""
+ },
+ {
+  "where": "SM.tex:225",
+  "text": "0.728",
+  "value": 0.728,
+  "tol": 0.00050005,
+  "kind": "value",
+  "src": "Q:holder_x25_dau_d1e-24_lo",
+  "note": ""
+ },
+ {
+  "where": "SM.tex:225",
+  "text": "0.729",
+  "value": 0.729,
+  "tol": 0.00050005,
+  "kind": "value",
+  "src": "Q:holder_x25_dau_d1e-24_hi",
+  "note": ""
+ },
+ {
+  "where": "SM.tex:225",
+  "text": "45.2575",
+  "value": 45.2575,
+  "tol": 5.0005e-05,
+  "kind": "value",
+  "src": "Q:lipschitz_cert_low",
+  "note": ""
+ },
+ {
+  "where": "SM.tex:225",
+  "text": "45.2625",
+  "value": 45.2625,
+  "tol": 5.0005e-05,
+  "kind": "value",
+  "src": "Q:lipschitz_cert_up",
+  "note": ""
+ },
+ {
+  "where": "SM.tex:225",
+  "text": "45.2612",
+  "value": 45.2612,
+  "tol": 5.0005e-05,
+  "kind": "value",
+  "src": "Q:lipschitz_sup_T_over_G2",
+  "note": ""
+ },
+ {
+  "where": "SM.tex:225",
+  "text": "0.814",
+  "value": 0.814,
+  "tol": 0.00050005,
+  "kind": "value",
+  "src": "Q:holder_x40_par_d1e-08_lo",
+  "note": ""
+ },
+ {
+  "where": "SM.tex:225",
+  "text": "0.807",
+  "value": 0.807,
+  "tol": 0.00050005,
+  "kind": "value",
+  "src": "Q:holder_x40_par_d1e-24_lo",
+  "note": ""
+ },
+ {
+  "where": "SM.tex:225",
+  "text": "58.0474",
+  "value": 58.0474,
+  "tol": 5.0005e-05,
+  "kind": "value",
+  "src": "Q:diffusive_blind_b1",
+  "note": ""
+ },
+ {
+  "where": "SM.tex:225",
+  "text": "0.4460",
+  "value": 0.446,
+  "tol": 0.0001,
+  "kind": "value",
+  "src": "Q:diffusive_blind_both_d1e-07",
+  "note": "printed 0.4460 for the certified interval [0.44609, 0.4461]"
+ },
+ {
+  "where": "SM.tex:225",
+  "text": "0.2918",
+  "value": 0.2918,
+  "tol": 0.0001,
+  "kind": "value",
+  "src": "Q:diffusive_blind_both_d1e-09",
+  "note": ""
+ },
+ {
+  "where": "SM.tex:225",
+  "text": "14.65",
+  "value": 14.65,
+  "tol": 0.0050005,
+  "kind": "value",
+  "src": "Q:diffusive_blind_gain_pct_d1e-07",
+  "note": ""
+ },
+ {
+  "where": "SM.tex:225",
+  "text": "26.5",
+  "value": 26.5,
+  "tol": 0.050005,
+  "kind": "value",
+  "src": "Q:diffusive_blind_gain_pct_d1e-09",
+  "note": ""
+ },
+ {
+  "where": "SM.tex:225",
+  "text": "0.830846",
+  "value": 0.830846,
+  "tol": 5.0005e-07,
+  "kind": "value",
+  "src": "Q:diffusive_floor",
+  "note": ""
+ },
+ {
+  "where": "SM.tex:227",
+  "text": "1.6e-89",
+  "value": 1.6e-89,
+  "tol": 5e-91,
+  "kind": "upper",
+  "src": "T:robin_two_layer_check_dps120.out|distinct layers nu=1\\.0.*= ([0-9.e+-]+)",
+  "note": "upper bound (nu = 1 rows)"
+ },
+ {
+  "where": "SM.tex:227",
+  "text": "1.4e-88",
+  "value": 1.4e-88,
+  "tol": 5e-90,
+  "kind": "upper",
+  "src": "T:robin_two_layer_check_dps120.out|distinct layers nu=0\\.8.*= ([0-9.e+-]+)",
+  "note": "upper bound (nu = 0.8 rows)"
+ },
+ {
+  "where": "SM.tex:229",
+  "text": "1.8e-8",
+  "value": 1.8e-08,
+  "tol": 1e-09,
+  "kind": "value",
+  "src": "F:semi_synthetic.json|J['huang_fit']['inversion_check_max_abs']",
+  "note": ""
+ }
+]

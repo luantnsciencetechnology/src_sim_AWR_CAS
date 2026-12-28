@@ -1,0 +1,18 @@
+=== (A) gains at the vG-Cho blind depth, nu=1, beta=1, E=1, T=1 (certified LP) ===
+  w0 = 0.4269270039, b1 = 15.39059796, floor = 0.919692
+  d=1e-03: e_par=0.7378 e_dau=0.9264 e_both=0.7378 [0.7378,0.7379]  gain=0.0%
+  d=1e-05: e_par=0.6028 e_dau=0.9198 e_both=0.5555 [0.5555,0.5556]  gain=7.8%
+  d=1e-07: e_par=0.4989 e_dau=0.9197 e_both=0.4044 [0.4044,0.4046]  gain=18.9%
+  d=1e-09: e_par=0.4186 e_dau=0.9197 e_both=0.3129 [0.3129,0.3131]  gain=25.3%
+=== (B) interior target T = c1(x0=b/2), nitrification nu=1, one layer, b=17.8, beta=1 (certified LP) ===
+  d=1e-04: e_par=8.376e-03 e_dau=2.967e-02 e_both=9.449e-03 [ub 8.381e-03]  best/both = 0.89 ; multipliers(both) = [3.447e-05 3.570e-05 0.000e+00]
+  d=1e-05: e_par=2.534e-03 e_dau=2.967e-03 e_both=9.449e-04 [ub 9.450e-04]  best/both = 2.68 ; multipliers(both) = [2.220e-11 9.013e-08 8.027e-07]
+  d=1e-06: e_par=7.675e-04 e_dau=2.967e-04 e_both=9.461e-05 [ub 9.461e-05]  best/both = 3.14 ; multipliers(both) = [2.026e-11 8.413e-10 8.089e-09]
+  d=1e-07: e_par=2.330e-04 e_dau=2.967e-05 e_both=1.000e-05 [ub 1.000e-05]  best/both = 2.97 ; multipliers(both) = [6.285e-12 3.788e-12 8.998e-11]
+  b=8 x0=b/2 d=1e-6: e_par=5.934e-04 e_dau=2.600e-04 e_both=2.600e-04 best/both=1.00
+  b=30 x0=b/2 d=1e-6: e_par=8.517e-04 e_dau=2.347e-03 e_both=1.491e-04 best/both=5.71
+  b=45 x0=b/2 d=1e-6: e_par=8.981e-04 e_dau=4.102e-03 e_both=3.285e-04 best/both=2.73
+=== (C) two-layer blind depths (illustrative sets) ===
+  topsoil(R=(3,1),kap=(0.03,0.2)) over vG, a=10, nu=1.0: b_n = ['24.2838', '40.08', '55.713', '71.2619', '86.763', '102.235']  w_n = ['0.38229', '0.39258', '0.39912', '0.40362', '0.40688', '0.40935']  max rel|G2| = 3.3e-37
+  topsoil(R=(3,1),kap=(0.03,0.2)) over vG, a=10, nu=0.8: b_n = ['30.4989', '62.0569', '93.5487', '125.07', '156.609', '188.16']  w_n = ['0.10904', '0.12952', '0.13694', '0.14074', '0.14305', '0.14459']  max rel|G2| = 5.7e-37
+  layer1 vG (sign cond. holds) over layer2 with swapped kappa (fails), a=10, nu=1: [(0, '0.560335', '10.16189', '2.1e-38')]

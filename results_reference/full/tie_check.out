@@ -1,0 +1,9 @@
+ omega      |G3/G3~|        |G3/G3~|*|sigma|   predicted const
+   1e+00  8.371861e-01   8.371861e-01   ratio/pred = 0.464664
+   1e+01  5.575085e-01   1.762997e+00   ratio/pred = 0.751557
+   1e+02  2.160829e-01   2.160829e+00   ratio/pred = 0.916806
+   1e+03  7.252693e-02   2.293503e+00   ratio/pred = 0.973051
+   1e+04  2.336760e-02   2.336760e+00   ratio/pred = 0.991403
+   1e+05  7.433239e-03   2.350596e+00   ratio/pred = 0.997274
+   1e+06  2.354989e-03   2.354989e+00   ratio/pred = 0.999137
+sup_w |G3/G3~| on 221 log points in [1e-5, 1e6] and w = 0: 1.216313

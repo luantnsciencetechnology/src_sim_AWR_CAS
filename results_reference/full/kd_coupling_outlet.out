@@ -1,0 +1,23 @@
+b=10 parent R1x1.3 R only (kappa fixed)              e/e~: 0.743/2.473 0.639/3.845 0.554/5.424 0.424/10.063 0.334/17.970  B_inf=9.02e+32  sup|G/G~|=5.59e+35 (w<=619)
+b=10 parent R1x1.3 R and kappa=R k                   e/e~: 0.743/2.475 0.639/3.909 0.554/5.516 0.424/10.218 0.334/18.204  B_inf=9.02e+32  sup|G/G~|=5.59e+35 (w<=619)
+b=10 parent R1x0.7 R only (kappa fixed)              e/e~: 0.743/1.362 0.639/1.348 0.554/1.347 0.424/1.346 0.334/1.345  B_inf=1.34  sup|G/G~|=1 (w<=802)
+b=10 parent R1x0.7 R and kappa=R k                   e/e~: 0.743/1.346 0.639/1.333 0.554/1.332 0.424/1.331 0.334/1.330  B_inf=1.33  sup|G/G~|=0.97 (w<=802)
+b=10 daughter R1x1.3 R only (kappa fixed)            e/e~: 0.919/0.946 0.764/2.585 0.575/5.218 0.373/5.302 0.266/5.302  B_inf=5.3  sup|G/G~|=6.7 (w<=1e+03)
+b=10 daughter R1x1.3 R and kappa=R k                 e/e~: 0.919/0.943 0.764/1.920 0.575/3.693 0.373/3.715 0.266/3.714  B_inf=3.71  sup|G/G~|=4.99 (w<=1e+03)
+b=10 daughter R1x0.7 R only (kappa fixed)            e/e~: 0.919/1.023 0.764/0.868 0.575/0.844 0.373/0.838 0.266/0.836  B_inf=0.835  sup|G/G~|=1 (w<=1e+03)
+b=10 daughter R1x0.7 R and kappa=R k                 e/e~: 0.919/1.015 0.764/0.876 0.575/0.845 0.373/0.839 0.266/0.837  B_inf=0.836  sup|G/G~|=1.4 (w<=1e+03)
+b=20 parent R1x1.3 R only (kappa fixed)              e/e~: 0.860/2.572 0.793/3.720 0.732/6.024 0.626/19.901 0.540/55.593  B_inf=9.06e+34  sup|G/G~|=1.52e+37 (w<=168)
+b=20 parent R1x1.3 R and kappa=R k                   e/e~: 0.860/2.626 0.793/3.846 0.732/6.338 0.626/20.705 0.540/57.512  B_inf=9.08e+34  sup|G/G~|=1.53e+37 (w<=168)
+b=20 parent R1x0.7 R only (kappa fixed)              e/e~: 0.860/1.623 0.793/1.612 0.732/1.611 0.626/1.610 0.540/1.610  B_inf=1.61  sup|G/G~|=1 (w<=217)
+b=20 parent R1x0.7 R and kappa=R k                   e/e~: 0.860/1.584 0.793/1.573 0.732/1.572 0.626/1.571 0.540/1.571  B_inf=1.57  sup|G/G~|=0.941 (w<=217)
+b=20 daughter R1x1.3 R only (kappa fixed)            e/e~: 0.968/0.996 0.873/2.697 0.742/4.912 0.541/4.910 0.420/4.910  B_inf=4.91  sup|G/G~|=4.14 (w<=422)
+b=20 daughter R1x1.3 R and kappa=R k                 e/e~: 0.968/0.996 0.873/4.061 0.742/4.283 0.541/4.278 0.420/4.277  B_inf=4.28  sup|G/G~|=3.49 (w<=422)
+b=20 daughter R1x0.7 R only (kappa fixed)            e/e~: 0.968/1.142 0.873/1.135 0.742/1.122 0.541/1.119 0.420/1.117  B_inf=1.12  sup|G/G~|=1.75 (w<=422)
+b=20 daughter R1x0.7 R and kappa=R k                 e/e~: 0.968/1.135 0.873/1.203 0.742/1.185 0.541/1.923 0.420/1.921  B_inf=1.92  sup|G/G~|=3.05 (w<=422)
+semi-infinite Robin: b1 = 15.259146, w = 0.425582
+Lc =  15.50 cm (outlet 0.24 cm below the blind depth): b1 = 15.218058 (shift -4.11e-02 cm), w = 0.427509
+Lc =  15.75 cm (outlet 0.49 cm below the blind depth): b1 = 15.238426 (shift -2.07e-02 cm), w = 0.426270
+Lc =  16.26 cm (outlet 1.00 cm below the blind depth): b1 = 15.257510 (shift -1.64e-03 cm), w = 0.425615
+Lc =  17.26 cm (outlet 2.00 cm below the blind depth): b1 = 15.259150 (shift +4.05e-06 cm), w = 0.425581
+Lc =  20.26 cm (outlet 5.00 cm below the blind depth): b1 = 15.259146 (shift -2.45e-13 cm), w = 0.425582
+Lc =  30.00 cm (outlet 14.74 cm below the blind depth): b1 = 15.259146 (shift +0.00e+00 cm), w = 0.425582

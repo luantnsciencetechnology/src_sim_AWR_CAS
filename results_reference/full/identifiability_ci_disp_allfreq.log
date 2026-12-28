@@ -1,0 +1,10 @@
+disp b=50 eta=0.01 Da1=0.50 Pe=10 K=549 tail=5.5e-11 (93s)
+   unknown [q=y*k1: cov=0.520 len=0.454 | dk=k2-k1: cov=0.660 rel.len=0.656] cov_wald=[0.69 0.85 0.63] cov_prof=[0.833 0.967 0.133] | median CI length (log-scale; 0.1 ~ +-5%): wald=[14.516  1.152 14.566] prof=[6.233 1.124 3.793] unbounded=[0.   0.43 0.  ] | med.bias=[ 2.256 -0.047 -0.646]
+            sandwich Wald: q cov=0.460 len=0.334 | dk cov=0.610 rel.len=0.566 | kappa2 cov=0.850
+   known   [q=y*k1: cov=0.970 len=0.299 | dk=k2-k1: cov=0.970 rel.len=0.332] cov_wald=[0.97 0.97 0.97] cov_prof=[0.967 0.933 0.933] | median CI length (log-scale; 0.1 ~ +-5%): wald=[0.01  0.296 0.299] prof=[0.01  0.3   0.304] unbounded=[0. 0. 0.] | med.bias=[-0.001 -0.001  0.003]
+            sandwich Wald: q cov=0.970 len=0.265 | dk cov=0.970 rel.len=0.291 | kappa2 cov=0.970
+disp b=200 eta=0.01 Da1=2.00 Pe=40 K=849 tail=3.8e-12 (198s)
+   unknown [q=y*k1: cov=0.220 len=0.060 | dk=k2-k1: cov=0.220 rel.len=0.056] cov_wald=[0.18 0.1  0.19] cov_prof=[0.333 0.2   0.367] | median CI length (log-scale; 0.1 ~ +-5%): wald=[0.    0.035 0.062] prof=[1.444 0.159 0.678] unbounded=[0. 0. 0.] | med.bias=[-0.006  0.001  0.011]
+            sandwich Wald: q cov=0.160 len=0.028 | dk cov=0.150 rel.len=0.018 | kappa2 cov=0.070
+   known   [q=y*k1: cov=0.910 len=0.252 | dk=k2-k1: cov=0.910 rel.len=0.252] cov_wald=[0.93 0.91 0.91] cov_prof=[0.9   0.933 0.933] | median CI length (log-scale; 0.1 ~ +-5%): wald=[0.002 0.228 0.252] prof=[0.002 0.225 0.249] unbounded=[0. 0. 0.] | med.bias=[ 0.    -0.005 -0.005]
+            sandwich Wald: q cov=0.880 len=0.210 | dk cov=0.890 rel.len=0.218 | kappa2 cov=0.890

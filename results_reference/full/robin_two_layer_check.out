@@ -1,0 +1,17 @@
+distinct layers nu=1.0 w=0.00: max rel |closed-brute| = 3.57e-28
+distinct layers nu=1.0 w=0.05: max rel |closed-brute| = 7.05e-28
+distinct layers nu=1.0 w=0.43: max rel |closed-brute| = 5.23e-26
+distinct layers nu=1.0 w=3.00: max rel |closed-brute| = 8.34e-10
+distinct layers nu=0.8 w=0.00: max rel |closed-brute| = 3.57e-28
+distinct layers nu=0.8 w=0.05: max rel |closed-brute| = 4.23e-27
+distinct layers nu=0.8 w=0.43: max rel |closed-brute| = 3.11e-23
+distinct layers nu=0.8 w=3.00: max rel |closed-brute| = 1.49e-08
+identical layers (must equal one-layer h(P)e1) nu=1.0 w=0.00: max rel |closed-brute| = 2.76e-19; vs one-layer h(P)e1 at b=20: 1.90e-41
+identical layers (must equal one-layer h(P)e1) nu=1.0 w=0.05: max rel |closed-brute| = 4.14e-19; vs one-layer h(P)e1 at b=20: 1.46e-41
+identical layers (must equal one-layer h(P)e1) nu=1.0 w=0.43: max rel |closed-brute| = 3.44e-17; vs one-layer h(P)e1 at b=20: 2.07e-41
+identical layers (must equal one-layer h(P)e1) nu=1.0 w=3.00: max rel |closed-brute| = 1.70e-02; vs one-layer h(P)e1 at b=20: 2.30e-41
+identical layers (must equal one-layer h(P)e1) nu=0.8 w=0.00: max rel |closed-brute| = 2.76e-19; vs one-layer h(P)e1 at b=20: 1.90e-41
+identical layers (must equal one-layer h(P)e1) nu=0.8 w=0.05: max rel |closed-brute| = 2.69e-18; vs one-layer h(P)e1 at b=20: 1.61e-41
+identical layers (must equal one-layer h(P)e1) nu=0.8 w=0.43: max rel |closed-brute| = 5.17e-15; vs one-layer h(P)e1 at b=20: 1.36e-41
+identical layers (must equal one-layer h(P)e1) nu=0.8 w=3.00: max rel |closed-brute| = 2.22e-01; vs one-layer h(P)e1 at b=20: 3.77e-41
+WORST 0.22194172189425843

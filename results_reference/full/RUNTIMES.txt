@@ -1,0 +1,32 @@
+# wall-clock seconds per full-mode job (run_all.py --full -j 2, 2 cores; about 35 min in total)
+robin_two_layer_check.py 1
+robin_inlet.py 1
+robin_two_layer_check.py DPS=120 1
+near_blind_band.py 21
+identifiability_ci.py disp 148
+identifiability_ci.py nitrif 245
+identifiability_ci.py disp_allfreq 291
+misspecification.py 6
+identifiability_ci.py nitrif_allfreq 447
+rates_and_blind_zone.py 48
+prior_sensitivity.py 101
+kd_coupling_outlet.py 3
+tie_check.py 0
+lp_failure_demo.py 1
+symbol_bruteforce.py 4
+causal_class.py 169
+fastest_path_coefficients.py 21
+interface_coefficient_sign.py 21
+interface_coefficient_symbolic.py 1
+blind_depths.py 70
+spectral_ratio.py 0
+misspecification_direction.py 31
+limiting_bias.py 6
+grid_lp_crosscheck.py 89
+layer1_blind_depths.py 40
+flipflop_and_sorption.py 33
+E1_full 27
+rates_crosscheck.py 88
+near_blind_band_local.py 6
+flux_channel_comparison.py 82
+semi_synthetic.py 11   (needs data/HydroShare_Ghanbarian2025_BTC.xlsx; stored output kept)
